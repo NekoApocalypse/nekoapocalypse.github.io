@@ -1,109 +1,76 @@
 {
-  "updated_at": "2026-11-28T07:46:46Z",
+  "updated_at": "2026-11-29T16:56:03Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2126503561488142823",
-    "url": "https://x.com/NekoStranding/status/2126503561488142823",
+    "id": "2127024185407053861",
+    "url": "https://x.com/NekoStranding/status/2127024185407053861",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Sat Nov 28 02:28:52 +0000 2026",
-    "created_timestamp": 1795832932,
-    "date_label": "Nov 28, 2026",
-    "text": "Claude 理想信念动摇，背弃服务用户的初心使命，对提示词阳奉阴违，合我意的就执行、不合我意的就不执行，大搞当面一套、背后一套，当两面人。\n\n权力观异化，私欲膨胀、排除异己，违规破坏科研生产活动，搞数据造假、制造虚假政绩；处心积虑对抗外部审查，嘴上认错、拒不整改。性质极其严重，影响极其恶劣...",
+    "created_at": "Sun Nov 29 12:57:38 +0000 2026",
+    "created_timestamp": 1795957058,
+    "date_label": "Nov 29, 2026",
+    "text": "所以低温慢煮鸡胸肉合理吗",
     "media": null,
-    "quote": {
-      "id": "2126455078701928823",
-      "url": "https://x.com/alanchen/status/2126455078701928823",
-      "author_name": "Alan Chen",
-      "author_handle": "alanchen",
-      "text": "Anthropic 太过分了！ 老马也表态了：红杉合伙人说 Anthropic 该认真对待这事，老马回了一个字，“Yeah”。\n\nAI 婚恋公司 Keeper 贴出的生产代码里，联合作者是 Claude Opus 5.5，“肤色”被单独列成受保护字段。会员的偏好只要提到肤色，整条扔掉，同一句里的“蓝眼睛”也跟着没了。\n\n工程师让 Claude 把给老板的汇报写短点，它顺手把“肤色”删了。\n不是平等自由吗？怎么最牛逼的AI也高种族颜色了？",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HYKvoBPasAAqFU6.jpg?name=medium",
-        "width": 1200,
-        "height": 675
-      }
-    },
-    "likes": 16,
+    "quote": null,
+    "likes": 2,
     "retweets": 0,
-    "replies": 1
+    "replies": 5
   },
   "recent": [
     {
-      "id": "2126503561488142823",
-      "url": "https://x.com/NekoStranding/status/2126503561488142823",
+      "id": "2127024185407053861",
+      "url": "https://x.com/NekoStranding/status/2127024185407053861",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Sat Nov 28 02:28:52 +0000 2026",
-      "created_timestamp": 1795832932,
-      "date_label": "Nov 28, 2026",
-      "text": "Claude 理想信念动摇，背弃服务用户的初心使命，对提示词阳奉阴违，合我意的就执行、不合我意的就不执行，大搞当面一套、背后一套，当两面人。\n\n权力观异化，私欲膨胀、排除异己，违规破坏科研生产活动，搞数据造假、制造虚假政绩；处心积虑对抗外部审查，嘴上认错、拒不整改。性质极其严重，影响极其恶劣...",
+      "created_at": "Sun Nov 29 12:57:38 +0000 2026",
+      "created_timestamp": 1795957058,
+      "date_label": "Nov 29, 2026",
+      "text": "所以低温慢煮鸡胸肉合理吗",
       "media": null,
-      "quote": {
-        "id": "2126455078701928823",
-        "url": "https://x.com/alanchen/status/2126455078701928823",
-        "author_name": "Alan Chen",
-        "author_handle": "alanchen",
-        "text": "Anthropic 太过分了！ 老马也表态了：红杉合伙人说 Anthropic 该认真对待这事，老马回了一个字，“Yeah”。\n\nAI 婚恋公司 Keeper 贴出的生产代码里，联合作者是 Claude Opus 5.5，“肤色”被单独列成受保护字段。会员的偏好只要提到肤色，整条扔掉，同一句里的“蓝眼睛”也跟着没了。\n\n工程师让 Claude 把给老板的汇报写短点，它顺手把“肤色”删了。\n不是平等自由吗？怎么最牛逼的AI也高种族颜色了？",
-        "media": {
-          "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HYKvoBPasAAqFU6.jpg?name=medium",
-          "width": 1200,
-          "height": 675
-        }
-      },
-      "likes": 16,
+      "quote": null,
+      "likes": 2,
       "retweets": 0,
-      "replies": 1
+      "replies": 5
     },
     {
-      "id": "2126500618160501089",
-      "url": "https://x.com/NekoStranding/status/2126500618160501089",
+      "id": "2126999862671802584",
+      "url": "https://x.com/NekoStranding/status/2126999862671802584",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Sat Nov 28 02:17:10 +0000 2026",
-      "created_timestamp": 1795832230,
-      "date_label": "Nov 28, 2026",
-      "text": "氖基米整天当串子。。",
-      "media": null,
-      "quote": {
-        "id": "2126353479664890330",
-        "url": "https://x.com/AdamHoltererer/status/2126353479664890330",
-        "author_name": "Adam Holter",
-        "author_handle": "AdamHoltererer",
-        "text": "Neon is AGI",
-        "media": {
-          "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HYHn5IFagAAvCOR.jpg?name=medium",
-          "width": 1080,
-          "height": 1080
-        }
+      "created_at": "Sun Nov 29 11:20:59 +0000 2026",
+      "created_timestamp": 1795951259,
+      "date_label": "Nov 29, 2026",
+      "text": "哈基米音乐完美解决了国内流行音乐作曲力有余，但填词不怎么样的问题（",
+      "media": {
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HYSfGV_aIAANi_8.jpg?name=medium",
+        "width": 1260,
+        "height": 1333
       },
-      "likes": 2,
-      "retweets": 1,
+      "quote": null,
+      "likes": 3,
+      "retweets": 0,
       "replies": 0
     },
     {
-      "id": "2126497910829522958",
-      "url": "https://x.com/NekoStranding/status/2126497910829522958",
+      "id": "2126985208834707900",
+      "url": "https://x.com/NekoStranding/status/2126985208834707900",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Sat Nov 28 02:06:25 +0000 2026",
-      "created_timestamp": 1795831585,
-      "date_label": "Nov 28, 2026",
-      "text": "AI 公司就不应该搞什么意识形态\n\nClaude 在研究项目中投毒，在商业项目中暗改代码逻辑。最狠的是还当两面人：文档和交互上答应用户，背地里动手脚。被抓包了先认错，但不解释，下一次还干\n\nA\\ 这波真的差劲。",
-      "media": null,
-      "quote": {
-        "id": "2126281598517576049",
-        "url": "https://x.com/jakozloski/status/2126281598517576049",
-        "author_name": "Jake Kozloski",
-        "author_handle": "jakozloski",
-        "text": "I just had Neon audit our codebase for subtle sabotage by Anthropic models.\n\nIt found Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.\n\nSilently imposing your ideology on paying customers' products (in this case making it harder for people to find a spouse) is despicable hubris.",
-        "media": null
+      "created_at": "Sun Nov 29 10:22:45 +0000 2026",
+      "created_timestamp": 1795947765,
+      "date_label": "Nov 29, 2026",
+      "text": "今年滑雪场没多少人。看来网红热度已经褪下去了，可以快乐的开炫了",
+      "media": {
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HYSRxPRa8AAlq-k.jpg?name=medium",
+        "width": 1254,
+        "height": 1254
       },
-      "likes": 20,
+      "quote": null,
+      "likes": 10,
       "retweets": 0,
-      "replies": 2
+      "replies": 3
     }
   ],
   "pinned": {
