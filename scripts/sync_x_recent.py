@@ -6,9 +6,12 @@ from __future__ import annotations
 import datetime as dt
 import html
 import json
+import os
 import pathlib
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 
 HANDLE = "NekoStranding"
@@ -16,10 +19,23 @@ DEFAULT_PINNED_ID = "2042286373609365593"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 JSON_PATH = ROOT / "assets" / "x-recent.json"
 INDEX_PATH = ROOT / "index.html"
+HEALTH_PATH = ROOT / ".cache" / "x-sync-health.json"
+RETRY_DELAYS = (5, 15, 45)
+MAX_FAILURE_AGE = dt.timedelta(hours=24)
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
+
+
+class RemoteSyncError(RuntimeError):
+    """An upstream fetch failed; safe to retry without replacing the snapshot."""
+
+
+def log_warning(message: str) -> None:
+    # Escape workflow-command characters and never log response bodies.
+    message = message.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    print(f"::warning::{message}", file=sys.stderr)
 
 
 def http_get(url: str, headers: dict[str, str] | None = None, timeout: int = 20) -> bytes:
@@ -27,18 +43,23 @@ def http_get(url: str, headers: dict[str, str] | None = None, timeout: int = 20)
     if headers:
         req_headers.update(headers)
     req = urllib.request.Request(url, headers=req_headers)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read()
+    except urllib.error.HTTPError as exc:
+        raise RemoteSyncError(f"GET {url}: HTTP {exc.code} {exc.reason}") from exc
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+        raise RemoteSyncError(f"GET {url}: {type(exc).__name__}: {exc}") from exc
 
 
 def discover_profile_status_ids(handle: str) -> tuple[str, list[str]]:
     """Return (pinned_id, chronological_recent_ids) from X profile via Jina Reader."""
     raw = ""
-    for hdrs in (
+    for attempt, hdrs in enumerate((
         {"X-Return-Format": "html", "X-No-Cache": "true"},
         {"X-Return-Format": "html"},
         {},
-    ):
+    ), start=1):
         try:
             raw = http_get(
                 f"https://r.jina.ai/https://x.com/{handle}",
@@ -47,7 +68,9 @@ def discover_profile_status_ids(handle: str) -> tuple[str, list[str]]:
             ).decode("utf-8", errors="replace")
             if f"/{handle}/status/" in raw or f"/{handle.lower()}/status/" in raw.lower():
                 break
-        except Exception:
+            log_warning(f"Profile discovery variant {attempt}: response contains no post links")
+        except RemoteSyncError as exc:
+            log_warning(f"Profile discovery variant {attempt}: {exc}")
             continue
 
     pattern = re.compile(rf"/{re.escape(handle)}/status/(\d+)", re.IGNORECASE)
@@ -60,7 +83,7 @@ def discover_profile_status_ids(handle: str) -> tuple[str, list[str]]:
             ordered_ids.append(tid)
 
     if not ordered_ids:
-        raise RuntimeError("No status IDs discovered from profile page")
+        raise RemoteSyncError("Jina profile discovery: no status IDs discovered from profile page")
 
     # If the first status on the profile is older than any later status, it is the Pinned post
     if len(ordered_ids) >= 2 and int(ordered_ids[0]) < max(int(x) for x in ordered_ids[1:]):
@@ -128,8 +151,18 @@ def extract_media(media_obj: dict | None) -> dict | None:
 
 def fetch_normalized_tweet(handle: str, tid: str) -> dict:
     raw = http_get(f"https://api.fxtwitter.com/{handle}/status/{tid}", timeout=15)
-    payload = json.loads(raw.decode("utf-8"))
-    t = payload.get("tweet") or {}
+    try:
+        payload = json.loads(raw.decode("utf-8"))
+    except (ValueError, UnicodeError) as exc:
+        raise RemoteSyncError(f"FxTwitter post {tid}: invalid JSON response") from exc
+    t = payload.get("tweet") if isinstance(payload, dict) else None
+    if (
+        not isinstance(t, dict)
+        or str(t.get("id")) != tid
+        or not isinstance(t.get("text"), str)
+        or not (t.get("created_timestamp") or t.get("created_at"))
+    ):
+        raise RemoteSyncError(f"FxTwitter post {tid}: missing or invalid tweet data")
     author = t.get("author") or {}
 
     quote_data = None
@@ -353,11 +386,10 @@ def _content_fingerprint(payload: dict) -> dict:
     }
 
 
-def main() -> int:
+def sync_once() -> int:
     pinned_id, recent_ids = discover_profile_status_ids(HANDLE)
     if not recent_ids:
-        print("No recent tweet IDs found", file=sys.stderr)
-        return 1
+        raise RemoteSyncError("Profile discovery: no recent tweet IDs found")
 
     prev_data: dict | None = None
     if JSON_PATH.exists():
@@ -368,10 +400,9 @@ def main() -> int:
 
     prev_latest_id = int(((prev_data or {}).get("latest") or {}).get("id") or 0)
     if prev_latest_id > int(recent_ids[0]):
-        print(
-            f"Keeping existing newer snapshot {prev_latest_id} > discovered {recent_ids[0]}"
+        raise RemoteSyncError(
+            f"Stale profile response: existing snapshot {prev_latest_id} > discovered {recent_ids[0]}"
         )
-        return 0
 
     pinned = fetch_normalized_tweet(HANDLE, pinned_id)
     recent = [fetch_normalized_tweet(HANDLE, tid) for tid in recent_ids[:3]]
@@ -395,7 +426,7 @@ def main() -> int:
         )
         new_html, count = re.subn(
             r"<!-- BEGIN_X_RECENT_CARDS -->.*?<!-- END_X_RECENT_CARDS -->",
-            cards_block,
+            lambda _: cards_block,
             index_html,
             flags=re.DOTALL,
         )
@@ -415,6 +446,54 @@ def main() -> int:
 
     print(f"Synced @NekoStranding: latest={recent[0]['id']} ({recent[0]['date_label']}), pinned={pinned['id']}")
     return 0
+
+
+def can_keep_snapshot(now: dt.datetime) -> bool:
+    """Only suppress upstream failures with a known recent successful sync."""
+    try:
+        snapshot = json.loads(JSON_PATH.read_text(encoding="utf-8"))
+        if not all(snapshot.get(key) for key in ("latest", "recent", "pinned")):
+            return False
+        health = json.loads(HEALTH_PATH.read_text(encoding="utf-8"))
+        last_success = dt.datetime.fromisoformat(health["last_success_at"])
+        age = now - last_success
+        return dt.timedelta(0) <= age < MAX_FAILURE_AGE
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return False
+
+
+def main() -> int:
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            sync_once()
+        except RemoteSyncError as exc:
+            log_warning(f"X sync attempt {attempt + 1}/{len(RETRY_DELAYS) + 1}: {exc}")
+            if attempt < len(RETRY_DELAYS):
+                delay = RETRY_DELAYS[attempt]
+                print(f"Retrying X sync in {delay}s", flush=True)
+                time.sleep(delay)
+                continue
+            if can_keep_snapshot(dt.datetime.now(dt.timezone.utc)):
+                message = "X sync temporarily unavailable; kept existing content. Last successful sync is less than 24h old."
+                log_warning(message)
+                result = 0
+            else:
+                message = "X sync failed: no verified successful sync within 24h, or no usable snapshot. Existing content was not replaced."
+                print(message, file=sys.stderr)
+                result = 1
+        else:
+            HEALTH_PATH.parent.mkdir(parents=True, exist_ok=True)
+            HEALTH_PATH.write_text(json.dumps({
+                "last_success_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+            }) + "\n", encoding="utf-8")
+            message = "X sync succeeded; last-success heartbeat refreshed (even if posts are unchanged)."
+            result = 0
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+                summary.write(f"### X sync\n\n{message}\n")
+        print(message)
+        return result
+    raise AssertionError("Unreachable retry state")
 
 
 if __name__ == "__main__":
