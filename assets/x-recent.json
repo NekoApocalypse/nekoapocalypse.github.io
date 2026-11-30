@@ -1,22 +1,63 @@
 {
-  "updated_at": "2026-11-29T16:56:03Z",
+  "updated_at": "2026-11-30T08:24:47Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2127024185407053861",
-    "url": "https://x.com/NekoStranding/status/2127024185407053861",
+    "id": "2127274756030500931",
+    "url": "https://x.com/NekoStranding/status/2127274756030500931",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Sun Nov 29 12:57:38 +0000 2026",
-    "created_timestamp": 1795957058,
-    "date_label": "Nov 29, 2026",
-    "text": "所以低温慢煮鸡胸肉合理吗",
+    "created_at": "Mon Nov 30 05:33:19 +0000 2026",
+    "created_timestamp": 1796016799,
+    "date_label": "Nov 30, 2026",
+    "text": "Gemini 4 Neon 确实有种很招人喜欢的中二病气息。。",
     "media": null,
-    "quote": null,
-    "likes": 2,
+    "quote": {
+      "id": "2127107412989747587",
+      "url": "https://x.com/LLMenjoyer/status/2127107412989747587",
+      "author_name": "llm_enjoyer",
+      "author_handle": "LLMenjoyer",
+      "text": "\"superhumanly erudite global teenager\" vs. GPT 6.2 Astra",
+      "media": {
+        "type": "video",
+        "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2127106884075466752/img/ALRPfm7un253PEtT.jpg?format=jpg&name=medium",
+        "video_url": "https://video.twimg.com/amplify_video/2127106884075466752/vid/avc1/720x1280/luIWvD6iJF1G8w_0.mp4?tag=29",
+        "width": 720,
+        "height": 1280
+      }
+    },
+    "likes": 7,
     "retweets": 0,
-    "replies": 5
+    "replies": 1
   },
   "recent": [
+    {
+      "id": "2127274756030500931",
+      "url": "https://x.com/NekoStranding/status/2127274756030500931",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Mon Nov 30 05:33:19 +0000 2026",
+      "created_timestamp": 1796016799,
+      "date_label": "Nov 30, 2026",
+      "text": "Gemini 4 Neon 确实有种很招人喜欢的中二病气息。。",
+      "media": null,
+      "quote": {
+        "id": "2127107412989747587",
+        "url": "https://x.com/LLMenjoyer/status/2127107412989747587",
+        "author_name": "llm_enjoyer",
+        "author_handle": "LLMenjoyer",
+        "text": "\"superhumanly erudite global teenager\" vs. GPT 6.2 Astra",
+        "media": {
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2127106884075466752/img/ALRPfm7un253PEtT.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2127106884075466752/vid/avc1/720x1280/luIWvD6iJF1G8w_0.mp4?tag=29",
+          "width": 720,
+          "height": 1280
+        }
+      },
+      "likes": 7,
+      "retweets": 0,
+      "replies": 1
+    },
     {
       "id": "2127024185407053861",
       "url": "https://x.com/NekoStranding/status/2127024185407053861",
@@ -28,9 +69,9 @@
       "text": "所以低温慢煮鸡胸肉合理吗",
       "media": null,
       "quote": null,
-      "likes": 2,
+      "likes": 5,
       "retweets": 0,
-      "replies": 5
+      "replies": 7
     },
     {
       "id": "2126999862671802584",
@@ -48,29 +89,9 @@
         "height": 1333
       },
       "quote": null,
-      "likes": 3,
+      "likes": 7,
       "retweets": 0,
       "replies": 0
-    },
-    {
-      "id": "2126985208834707900",
-      "url": "https://x.com/NekoStranding/status/2126985208834707900",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Sun Nov 29 10:22:45 +0000 2026",
-      "created_timestamp": 1795947765,
-      "date_label": "Nov 29, 2026",
-      "text": "今年滑雪场没多少人。看来网红热度已经褪下去了，可以快乐的开炫了",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HYSRxPRa8AAlq-k.jpg?name=medium",
-        "width": 1254,
-        "height": 1254
-      },
-      "quote": null,
-      "likes": 10,
-      "retweets": 0,
-      "replies": 3
     }
   ],
   "pinned": {
