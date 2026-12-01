@@ -1,89 +1,86 @@
 {
-  "updated_at": "2026-11-30T23:23:47Z",
+  "updated_at": "2026-12-01T16:03:26Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2127326152108970279",
-    "url": "https://x.com/NekoStranding/status/2127326152108970279",
+    "id": "2127641262526476676",
+    "url": "https://x.com/NekoStranding/status/2127641262526476676",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Mon Nov 30 08:57:33 +0000 2026",
-    "created_timestamp": 1796029053,
-    "date_label": "Nov 30, 2026",
-    "text": "Gemini 又在和我抱怨 Antigravity 的难用了（",
-    "media": {
-      "type": "photo",
-      "thumb_url": "https://pbs.twimg.com/media/HYXHzA8boAA7KA-.png?name=medium",
-      "width": 556,
-      "height": 208
-    },
+    "created_at": "Tue Dec 01 05:49:41 +0000 2026",
+    "created_timestamp": 1796104181,
+    "date_label": "Dec 1, 2026",
+    "text": "哎，人和 Agent 合作还是要遵循注意力的规律\n\n作为贵人类要有点 b 数，不能以为自己像大模型一样塞钱进去就能不停的吐 token",
+    "media": null,
     "quote": null,
-    "likes": 2,
+    "likes": 12,
     "retweets": 0,
-    "replies": 1
+    "replies": 2
   },
   "recent": [
     {
-      "id": "2127326152108970279",
-      "url": "https://x.com/NekoStranding/status/2127326152108970279",
+      "id": "2127641262526476676",
+      "url": "https://x.com/NekoStranding/status/2127641262526476676",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Mon Nov 30 08:57:33 +0000 2026",
-      "created_timestamp": 1796029053,
-      "date_label": "Nov 30, 2026",
-      "text": "Gemini 又在和我抱怨 Antigravity 的难用了（",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HYXHzA8boAA7KA-.png?name=medium",
-        "width": 556,
-        "height": 208
-      },
+      "created_at": "Tue Dec 01 05:49:41 +0000 2026",
+      "created_timestamp": 1796104181,
+      "date_label": "Dec 1, 2026",
+      "text": "哎，人和 Agent 合作还是要遵循注意力的规律\n\n作为贵人类要有点 b 数，不能以为自己像大模型一样塞钱进去就能不停的吐 token",
+      "media": null,
       "quote": null,
-      "likes": 2,
+      "likes": 12,
       "retweets": 0,
-      "replies": 1
+      "replies": 2
     },
     {
-      "id": "2127274756030500931",
-      "url": "https://x.com/NekoStranding/status/2127274756030500931",
+      "id": "2127605224798081215",
+      "url": "https://x.com/NekoStranding/status/2127605224798081215",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Mon Nov 30 05:33:19 +0000 2026",
-      "created_timestamp": 1796016799,
-      "date_label": "Nov 30, 2026",
-      "text": "Gemini 4 Neon 确实有种很招人喜欢的中二病气息。。",
+      "created_at": "Tue Dec 01 03:26:29 +0000 2026",
+      "created_timestamp": 1796095589,
+      "date_label": "Dec 1, 2026",
+      "text": "GTA 6 这路人牛逼...\n看开头：啊？ 0_0\n看中间：啊？？？0_o\n看结尾：啊啊啊啊啊啊？？？？OAO",
       "media": null,
       "quote": {
-        "id": "2127107412989747587",
-        "url": "https://x.com/LLMenjoyer/status/2127107412989747587",
-        "author_name": "llm_enjoyer",
-        "author_handle": "LLMenjoyer",
-        "text": "\"superhumanly erudite global teenager\" vs. GPT 6.2 Astra",
+        "id": "2127319221881204761",
+        "url": "https://x.com/magicmike340/status/2127319221881204761",
+        "author_name": "Mike 🇸🇳",
+        "author_handle": "magicmike340",
+        "text": "C’est la scène la plus terrifiante que j’aie jamais vue dans un GTA. 😭",
         "media": {
           "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2127106884075466752/img/ALRPfm7un253PEtT.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2127106884075466752/vid/avc1/720x1280/luIWvD6iJF1G8w_0.mp4?tag=29",
-          "width": 720,
-          "height": 1280
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2127010589872414720/img/cvRbrO3sbv0vYJ99.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2127010589872414720/vid/avc1/1080x1342/mav6LfOrqg4E6v9l.mp4?tag=29",
+          "width": 1080,
+          "height": 1342
         }
       },
-      "likes": 10,
-      "retweets": 0,
-      "replies": 1
+      "likes": 24,
+      "retweets": 1,
+      "replies": 0
     },
     {
-      "id": "2127024185407053861",
-      "url": "https://x.com/NekoStranding/status/2127024185407053861",
+      "id": "2127604670059454690",
+      "url": "https://x.com/NekoStranding/status/2127604670059454690",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Sun Nov 29 12:57:38 +0000 2026",
-      "created_timestamp": 1795957058,
-      "date_label": "Nov 29, 2026",
-      "text": "所以低温慢煮鸡胸肉合理吗",
+      "created_at": "Tue Dec 01 03:24:16 +0000 2026",
+      "created_timestamp": 1796095456,
+      "date_label": "Dec 1, 2026",
+      "text": "我的天，宝藏文章。马上收藏了\n\n能抓住人的好视频、好文章、好故事都是有共识的。这文章不仅给了配方，而且还给了原理：\n\n人为什么会停下看你？\n人为什么会留下来看完？\n人为什么会记住你的内容？\n人为什么会对你留下印象？\n为什么把你发给别人？\n\n这么短一篇文章解决这么多问题。马上收藏，深入学习",
       "media": null,
-      "quote": null,
+      "quote": {
+        "id": "2127094045239566601",
+        "url": "https://x.com/tuanle/status/2127094045239566601",
+        "author_name": "Tuan Le",
+        "author_handle": "tuanle",
+        "text": "https://x.com/i/article/2127094039191437312",
+        "media": null
+      },
       "likes": 5,
-      "retweets": 0,
-      "replies": 8
+      "retweets": 2,
+      "replies": 0
     }
   ],
   "pinned": {
