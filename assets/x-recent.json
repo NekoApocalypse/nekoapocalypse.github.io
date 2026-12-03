@@ -1,109 +1,97 @@
 {
-  "updated_at": "2026-12-02T13:52:46Z",
+  "updated_at": "2026-12-03T16:34:03Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2128001199031136265",
-    "url": "https://x.com/NekoStranding/status/2128001199031136265",
+    "id": "2128370923917172898",
+    "url": "https://x.com/NekoStranding/status/2128370923917172898",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Wed Dec 02 05:39:56 +0000 2026",
-    "created_timestamp": 1796189996,
-    "date_label": "Dec 2, 2026",
-    "text": "人民的韭姐",
+    "created_at": "Thu Dec 03 06:09:06 +0000 2026",
+    "created_timestamp": 1796278146,
+    "date_label": "Dec 3, 2026",
+    "text": "搞 AI 制药的又要神经紧张了",
     "media": null,
     "quote": {
-      "id": "2127926620665401351",
-      "url": "https://x.com/yovartija_nattv/status/2127926620665401351",
-      "author_name": "Yö/ttevakt|sama🏴‍☠️🇫🇮🏴",
-      "author_handle": "yovartija_nattv",
-      "text": "2026年12月2日，人类投资界正式进入了新时代——巴菲特死了，而久留美还活着",
+      "id": "2127810443485851867",
+      "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+      "author_name": "Google DeepMind",
+      "author_handle": "GoogleDeepMind",
+      "text": "We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab.",
       "media": {
-        "type": "video",
-        "thumb_url": "https://pbs.twimg.com/tweet_video_thumb/HYfp-J5bsAAkaum.jpg?format=jpg&name=medium",
-        "video_url": "https://video.twimg.com/tweet_video/HYfp-J5bsAAkaum.mp4",
-        "width": 500,
-        "height": 500
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HYd8ZwDXgAADPFH.jpg?name=medium",
+        "width": 2400,
+        "height": 1350
       }
     },
-    "likes": 7,
-    "retweets": 1,
+    "likes": 2,
+    "retweets": 0,
     "replies": 1
   },
   "recent": [
     {
-      "id": "2128001199031136265",
-      "url": "https://x.com/NekoStranding/status/2128001199031136265",
+      "id": "2128370923917172898",
+      "url": "https://x.com/NekoStranding/status/2128370923917172898",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Wed Dec 02 05:39:56 +0000 2026",
-      "created_timestamp": 1796189996,
-      "date_label": "Dec 2, 2026",
-      "text": "人民的韭姐",
+      "created_at": "Thu Dec 03 06:09:06 +0000 2026",
+      "created_timestamp": 1796278146,
+      "date_label": "Dec 3, 2026",
+      "text": "搞 AI 制药的又要神经紧张了",
       "media": null,
       "quote": {
-        "id": "2127926620665401351",
-        "url": "https://x.com/yovartija_nattv/status/2127926620665401351",
-        "author_name": "Yö/ttevakt|sama🏴‍☠️🇫🇮🏴",
-        "author_handle": "yovartija_nattv",
-        "text": "2026年12月2日，人类投资界正式进入了新时代——巴菲特死了，而久留美还活着",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/tweet_video_thumb/HYfp-J5bsAAkaum.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/tweet_video/HYfp-J5bsAAkaum.mp4",
-          "width": 500,
-          "height": 500
-        }
-      },
-      "likes": 7,
-      "retweets": 1,
-      "replies": 1
-    },
-    {
-      "id": "2128001053702676823",
-      "url": "https://x.com/NekoStranding/status/2128001053702676823",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Wed Dec 02 05:39:22 +0000 2026",
-      "created_timestamp": 1796189962,
-      "date_label": "Dec 2, 2026",
-      "text": "Gemini 4 Argon 还是不可替代。Google 把它下架了真是傻逼行为\n\n做方案和写 Skill 的时候，我就需要模型有那种：\n「诶？虽然我没直接说这个需求，但你还真 tnd 还真是个天才！」式的自主发挥\n\nCarbon 做题做傻了，Neon 的心眼不够多",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HYgtrY2bQAAeYdE.jpg?name=medium",
-        "width": 220,
-        "height": 173
-      },
-      "quote": null,
-      "likes": 15,
-      "retweets": 0,
-      "replies": 2
-    },
-    {
-      "id": "2127922576215429146",
-      "url": "https://x.com/NekoStranding/status/2127922576215429146",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Wed Dec 02 00:27:31 +0000 2026",
-      "created_timestamp": 1796171251,
-      "date_label": "Dec 2, 2026",
-      "text": "巴菲特去世。乘鹤西去找他的好搭档芒格去了",
-      "media": null,
-      "quote": {
-        "id": "2127901847658561777",
-        "url": "https://x.com/WatcherGuru/status/2127901847658561777",
-        "author_name": "Watcher Guru",
-        "author_handle": "WatcherGuru",
-        "text": "BREAKING: Berkshire Hathaway announces Billionaire Warren Buffett has died at 96.",
+        "id": "2127810443485851867",
+        "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+        "author_name": "Google DeepMind",
+        "author_handle": "GoogleDeepMind",
+        "text": "We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab.",
         "media": {
           "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HYfTc6VXsAALhHP.jpg?name=medium",
-          "width": 1800,
-          "height": 1365
+          "thumb_url": "https://pbs.twimg.com/media/HYd8ZwDXgAADPFH.jpg?name=medium",
+          "width": 2400,
+          "height": 1350
         }
       },
       "likes": 2,
       "retweets": 0,
-      "replies": 0
+      "replies": 1
+    },
+    {
+      "id": "2128360888273162541",
+      "url": "https://x.com/NekoStranding/status/2128360888273162541",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Thu Dec 03 05:29:13 +0000 2026",
+      "created_timestamp": 1796275753,
+      "date_label": "Dec 3, 2026",
+      "text": "语义坍缩\n\n实际操作上，我感觉模型就算有外部输入也会陷入语义坍缩。必须有人反复敲打它",
+      "media": null,
+      "quote": {
+        "id": "2128279489650311299",
+        "url": "https://x.com/leo114119/status/2128279489650311299",
+        "author_name": "Leo · Building w/ AI",
+        "author_handle": "leo114119",
+        "text": "《Nature Machine Intelligence》刚发了篇挺扎心的论文：\n\n让多个大模型在无外部输入下自由对话 200 到 1000 轮，不管怎么调参数、改 Prompt、上强化学习，甚至套上三位学术大师的人设，试了 13 种方法全都逃不掉“语义坍缩”。\n\n表面看一直在换新词，实际上意思越聊越窄，全在原地打转。\n\n没有真实世界的反馈和外部验证兜底，让 AI 跟 AI 聊一千轮，最后大概率只会筛出一堆平均值的平均值。。。。\n\n这听起来就像阿里的中高层在开会的情景一模一样。。。\n\nhttps://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D",
+        "media": null
+      },
+      "likes": 4,
+      "retweets": 0,
+      "replies": 2
+    },
+    {
+      "id": "2128360484818886769",
+      "url": "https://x.com/NekoStranding/status/2128360484818886769",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Thu Dec 03 05:27:37 +0000 2026",
+      "created_timestamp": 1796275657,
+      "date_label": "Dec 3, 2026",
+      "text": "「Frontier Model 不只是工具，而是一种认知环境」\n\n刚刚在推上刷到的，忘了是谁说的了。。",
+      "media": null,
+      "quote": null,
+      "likes": 1,
+      "retweets": 0,
+      "replies": 1
     }
   ],
   "pinned": {
