@@ -1,29 +1,51 @@
 {
-  "updated_at": "2026-12-06T13:28:46Z",
+  "updated_at": "2026-12-07T03:30:22Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2129531198099915084",
-    "url": "https://x.com/NekoStranding/status/2129531198099915084",
+    "id": "2129766017459184124",
+    "url": "https://x.com/NekoStranding/status/2129766017459184124",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Sun Dec 06 10:59:37 +0000 2026",
-    "created_timestamp": 1796554777,
-    "date_label": "Dec 6, 2026",
-    "text": "尊嘟假嘟？Gemini 也能用上 computer use？那岂不是 Codex 真要完蛋了",
+    "created_at": "Mon Dec 07 02:32:42 +0000 2026",
+    "created_timestamp": 1796610762,
+    "date_label": "Dec 7, 2026",
+    "text": "我面试开发岗，不会直接问「代码有多少是 Agent 写的」，而是从顶层认知往下问：\n\n你相信 RSI 吗？你觉得 AI 现在离全自主还差多少？什么事上行什么事上不行？你作为人的竞争力还在哪里？\n\nAI 的变化太快了。不仅要搞清楚它现在的能力边界，还要持续搞清楚它接下来的能力边界",
     "media": null,
     "quote": {
-      "id": "2128909838319297001",
-      "url": "https://x.com/GaoShanZkk/status/2128909838319297001",
-      "author_name": "高山仰止（AI 版）",
-      "author_handle": "GaoShanZkk",
-      "text": "卧槽！Antigravity 用户全体起立！！\n\n再也不用羡慕隔壁 Codex 了😭\n\nGoogle AI Studio 公开了 Cua Driver 的集成指南，直接为 Antigravity 解锁 Computer Use 能力。\n\n功能非常强大：\n\n1、后台干活，不抢鼠标\n\nAI 在后台疯狂操作桌面软件，你在前台照常办公、写代码、刷推特，互不干扰！\n\n2、三大操作系统全部支持\n\nmacOS、Windows、Linux，原生桌面 App、Electron 软件、浏览器，统统都能操作。\n\n3、告别截图猜坐标\n\n通过读取系统原生无障碍树，直接识别按钮、输入框、菜单等 UI 控件，结合截图实现更精准的操作。\n\n4、Antigravity 零代码接入\n\n直接将 Cua Driver 配置为本地 MCP 服务器，一行代码都不用写！\n\n进阶玩家还可以通过 Python 或 TypeScript SDK 搭建自己的自动化工作流。\n\n/\n\n前几天还有人在问 Antigravity 什么时候才能拥有 Codex 的桌面控制能力，没想到 Google 直接把作业送到脸上了！\n\n安装也极其简单，把下面这份官方文档丢给 Antigravity，让它自己完成安装和配置。\n\nGoogle 官方集成指南：\n\nhttps://aistudio.google.com/learn/partner-cua-computer-use-gemini\n\n以前 Antigravity 帮你写代码，现在还能在后台帮你操作电脑。\n\n这波 Antigravity 玩家必须安排上！！",
+      "id": "2129609293569941612",
+      "url": "https://x.com/victor_wu/status/2129609293569941612",
+      "author_name": "victor-wu.eth",
+      "author_handle": "victor_wu",
+      "text": "最近面试程序员，一旦面试者说“虽然现在都是 Agent 写的，但我还是会去人工 review 一下代码，因为我对 Agent 写的代码不是很放心”，我一律在心里把他的面试分数扣光。\n\n这基本上只能证明：他既不懂 Agent，也不懂他自己，且还爱撒谎。",
       "media": null
     },
-    "likes": 3,
+    "likes": 2,
     "retweets": 0,
-    "replies": 2
+    "replies": 0
   },
   "recent": [
+    {
+      "id": "2129766017459184124",
+      "url": "https://x.com/NekoStranding/status/2129766017459184124",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Mon Dec 07 02:32:42 +0000 2026",
+      "created_timestamp": 1796610762,
+      "date_label": "Dec 7, 2026",
+      "text": "我面试开发岗，不会直接问「代码有多少是 Agent 写的」，而是从顶层认知往下问：\n\n你相信 RSI 吗？你觉得 AI 现在离全自主还差多少？什么事上行什么事上不行？你作为人的竞争力还在哪里？\n\nAI 的变化太快了。不仅要搞清楚它现在的能力边界，还要持续搞清楚它接下来的能力边界",
+      "media": null,
+      "quote": {
+        "id": "2129609293569941612",
+        "url": "https://x.com/victor_wu/status/2129609293569941612",
+        "author_name": "victor-wu.eth",
+        "author_handle": "victor_wu",
+        "text": "最近面试程序员，一旦面试者说“虽然现在都是 Agent 写的，但我还是会去人工 review 一下代码，因为我对 Agent 写的代码不是很放心”，我一律在心里把他的面试分数扣光。\n\n这基本上只能证明：他既不懂 Agent，也不懂他自己，且还爱撒谎。",
+        "media": null
+      },
+      "likes": 2,
+      "retweets": 0,
+      "replies": 0
+    },
     {
       "id": "2129531198099915084",
       "url": "https://x.com/NekoStranding/status/2129531198099915084",
@@ -42,9 +64,9 @@
         "text": "卧槽！Antigravity 用户全体起立！！\n\n再也不用羡慕隔壁 Codex 了😭\n\nGoogle AI Studio 公开了 Cua Driver 的集成指南，直接为 Antigravity 解锁 Computer Use 能力。\n\n功能非常强大：\n\n1、后台干活，不抢鼠标\n\nAI 在后台疯狂操作桌面软件，你在前台照常办公、写代码、刷推特，互不干扰！\n\n2、三大操作系统全部支持\n\nmacOS、Windows、Linux，原生桌面 App、Electron 软件、浏览器，统统都能操作。\n\n3、告别截图猜坐标\n\n通过读取系统原生无障碍树，直接识别按钮、输入框、菜单等 UI 控件，结合截图实现更精准的操作。\n\n4、Antigravity 零代码接入\n\n直接将 Cua Driver 配置为本地 MCP 服务器，一行代码都不用写！\n\n进阶玩家还可以通过 Python 或 TypeScript SDK 搭建自己的自动化工作流。\n\n/\n\n前几天还有人在问 Antigravity 什么时候才能拥有 Codex 的桌面控制能力，没想到 Google 直接把作业送到脸上了！\n\n安装也极其简单，把下面这份官方文档丢给 Antigravity，让它自己完成安装和配置。\n\nGoogle 官方集成指南：\n\nhttps://aistudio.google.com/learn/partner-cua-computer-use-gemini\n\n以前 Antigravity 帮你写代码，现在还能在后台帮你操作电脑。\n\n这波 Antigravity 玩家必须安排上！！",
         "media": null
       },
-      "likes": 3,
+      "likes": 6,
       "retweets": 0,
-      "replies": 2
+      "replies": 3
     },
     {
       "id": "2129398332737147118",
@@ -71,34 +93,6 @@
         }
       },
       "likes": 4,
-      "retweets": 0,
-      "replies": 0
-    },
-    {
-      "id": "2128688494356951058",
-      "url": "https://x.com/NekoStranding/status/2128688494356951058",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Fri Dec 04 03:11:00 +0000 2026",
-      "created_timestamp": 1796353860,
-      "date_label": "Dec 4, 2026",
-      "text": "我觉得一点问题都没有啊！秦始皇骑喜羊羊摇摇车不本来就应该是某种非常阴间且国疯的东西。。。",
-      "media": null,
-      "quote": {
-        "id": "2128651427119796379",
-        "url": "https://x.com/UFO2002616/status/2128651427119796379",
-        "author_name": "Heithon",
-        "author_handle": "UFO2002616",
-        "text": "Minimax M4 雷霆大思考整整 3 小时，直出的秦始皇骑喜羊羊摇摇车，一个提示词吃了我 80% 的周额度\n  \n我大受震撼，从来没见过哪个模型做出这样精致的丑东西，完全看不出一点蒸馏的影子。这人脸是真建模了的，而不是用个垃圾模型套贴图，这摇摇车相当奇怪，但是又非常对提示词的味\n\n同时测试 6.2 Astra Max 和 Neon Max，这两个基本上一小时搞定，都是那种你能想到的中规中矩的东西，M4 这个是又惊喜又惊吓，不得不说是个相当牛逼的模型",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2128651137163370496/img/JhY9MQiwuH1EibN1.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2128651137163370496/vid/avc1/1624x1518/Sn69c6VgfG0-mxOX.mp4?tag=29",
-          "width": 1624,
-          "height": 1518
-        }
-      },
-      "likes": 13,
       "retweets": 0,
       "replies": 0
     }
