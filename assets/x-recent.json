@@ -1,29 +1,47 @@
 {
-  "updated_at": "2026-12-07T15:19:05Z",
+  "updated_at": "2026-12-08T05:00:29Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2129933299216941507",
-    "url": "https://x.com/NekoStranding/status/2129933299216941507",
+    "id": "2130152364292354089",
+    "url": "https://x.com/NekoStranding/status/2130152364292354089",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Mon Dec 07 13:37:25 +0000 2026",
-    "created_timestamp": 1796650645,
-    "date_label": "Dec 7, 2026",
-    "text": "传出去，就说拉来 1000 个赞大佬穿女装",
-    "media": null,
-    "quote": {
-      "id": "2129808075070841244",
-      "url": "https://x.com/ewind_dev/status/2129808075070841244",
-      "author_name": "Evan (Yifeng) Wang",
-      "author_handle": "ewind_dev",
-      "text": "……除非这条 1k like",
-      "media": null
+    "created_at": "Tue Dec 08 04:07:54 +0000 2026",
+    "created_timestamp": 1796702874,
+    "date_label": "Dec 8, 2026",
+    "text": "绝区零这个拍卖大亨真好玩，有炒股那个感觉了（\n\n逻辑很股市：算计别人知道什么不知道什么，然后把价格炒上去坑那些最贪最侥幸的人。。",
+    "media": {
+      "type": "photo",
+      "thumb_url": "https://pbs.twimg.com/media/HY_SR8gaUAANl7H.jpg?name=medium",
+      "width": 2340,
+      "height": 1080
     },
-    "likes": 1,
+    "quote": null,
+    "likes": 3,
     "retweets": 0,
-    "replies": 0
+    "replies": 1
   },
   "recent": [
+    {
+      "id": "2130152364292354089",
+      "url": "https://x.com/NekoStranding/status/2130152364292354089",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Tue Dec 08 04:07:54 +0000 2026",
+      "created_timestamp": 1796702874,
+      "date_label": "Dec 8, 2026",
+      "text": "绝区零这个拍卖大亨真好玩，有炒股那个感觉了（\n\n逻辑很股市：算计别人知道什么不知道什么，然后把价格炒上去坑那些最贪最侥幸的人。。",
+      "media": {
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HY_SR8gaUAANl7H.jpg?name=medium",
+        "width": 2340,
+        "height": 1080
+      },
+      "quote": null,
+      "likes": 3,
+      "retweets": 0,
+      "replies": 1
+    },
     {
       "id": "2129933299216941507",
       "url": "https://x.com/NekoStranding/status/2129933299216941507",
@@ -70,35 +88,7 @@
         }
       },
       "likes": 2,
-      "retweets": 0,
-      "replies": 1
-    },
-    {
-      "id": "2129802597376938148",
-      "url": "https://x.com/NekoStranding/status/2129802597376938148",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 07 04:58:03 +0000 2026",
-      "created_timestamp": 1796619483,
-      "date_label": "Dec 7, 2026",
-      "text": "孙哥这段说的确实有道理。像写代码、解数学题，这种符号领域的事，AI 都已经全给摘完了，依靠的是过去三四十年互联网积累的真实数据\n\n下一个突破点在物理世界。而这个地方没有那么多标注和积累，业界又要开始打硬仗了，AI 的瓶颈可能又要显现了\n\n但这未必代表普通人就有机会（",
-      "media": null,
-      "quote": {
-        "id": "2129756529226404338",
-        "url": "https://x.com/leo114119/status/2129756529226404338",
-        "author_name": "LeoChenX",
-        "author_handle": "leo114119",
-        "text": "孙宇晨孙哥预言：连黎曼猜想都解了，这波 AI通用大模型能力已经到高点了\n\n互联网三四十年的文本富矿挖完，剩下的世界模型和物理实验根本没现成数据——通用大模型的上限，是不是真的到了？\n\n难怪 Dario 说要慢下来，可能接下来LLM 能进化的地方不多了。。。",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2129702463276220416/img/xCrLkUIdq5GiynnL.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2129702463276220416/vid/avc1/720x1560/sKHu94l3tl7MutR1.mp4?tag=29",
-          "width": 720,
-          "height": 1560
-        }
-      },
-      "likes": 4,
-      "retweets": 0,
+      "retweets": 1,
       "replies": 1
     }
   ],
