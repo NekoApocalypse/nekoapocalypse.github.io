@@ -1,29 +1,63 @@
 {
-  "updated_at": "2026-12-08T18:23:14Z",
+  "updated_at": "2026-12-09T20:56:09Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2130315679668826122",
-    "url": "https://x.com/NekoStranding/status/2130315679668826122",
+    "id": "2130571631630389573",
+    "url": "https://x.com/NekoStranding/status/2130571631630389573",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Tue Dec 08 14:56:52 +0000 2026",
-    "created_timestamp": 1796741812,
-    "date_label": "Dec 8, 2026",
-    "text": "跟土豆姐学点人类黑话，方便给 AI 许愿\n\n• coyote time 土狼时间，游戏概念，刚从台阶掉下去的几毫秒按跳也能起跳\n• hitstop 卡肉，游戏概念，玩过怪猎的应该熟\n• impact frame 黑闪/白闪，动画概念\n• perceived latency 体感延迟，用即刻的动画反馈掩盖系统延迟\n• optimistic UI 乐观更新，即 UI 先反馈给用户，后台随后跟上\n• graceful degradation 优雅降级，后台出错的时候留个基础功能给用户用\n• progressive disclosure 渐进式披露，写 Skill 和做 UX 都有用\n• information scent 信息暗示，让用户的凭直觉知道那个组件背后是什么信息\n• liveness 活性，就是没卡死的意思\n• deadlock freedom 免于死锁，并发概念\n• linearizability 可线性化，并发概念，即几个并发事件同时发生，和它们依次发生，效果一致\n• vacuously true 虚真，逻辑概念，假命题推出任何命题，其推论都为真。e.g. 如果天上下二向箔，你的爱豆就和你结婚 -> 这是真命题，因为前键永远是假命题",
+    "created_at": "Wed Dec 09 07:53:55 +0000 2026",
+    "created_timestamp": 1796802835,
+    "date_label": "Dec 9, 2026",
+    "text": "卧槽？卧槽？Nano Banana 3 可以原生给图片分层了？带上 Antigravity 就可以生成 live2d 了？",
     "media": null,
     "quote": {
-      "id": "2128224903812006072",
-      "url": "https://x.com/poteto/status/2128224903812006072",
-      "author_name": "lauren",
-      "author_handle": "poteto",
-      "text": "learn new words. you can only ask for what you can imagine\n\n• coyote time\n• hitstop\n• impact frame\n• perceived latency\n• optimistic UI\n• graceful degradation\n• progressive disclosure\n• information scent\n• liveness\n• deadlock freedom\n• linearizability\n• vacuously true",
-      "media": null
+      "id": "2130450398960091426",
+      "url": "https://x.com/de_nier_ai/status/2130450398960091426",
+      "author_name": "AiDeNier（アイデニール）",
+      "author_handle": "de_nier_ai",
+      "text": "あー、これはやってますねぇ！\nローカル生成したイラストを、NanoBanana3でパーツ分けし、AntigravityでLive2D風のアバターを作りました！\nかなり精度高いのでは😳",
+      "media": {
+        "type": "video",
+        "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2130450215299891200/img/U70D-aiQ5B6Ew5Ov.jpg?format=jpg&name=medium",
+        "video_url": "https://video.twimg.com/amplify_video/2130450215299891200/vid/avc1/1472x888/fqpSW1KhDSjQoQqj.mp4?tag=29",
+        "width": 1472,
+        "height": 888
+      }
     },
-    "likes": 0,
+    "likes": 9,
     "retweets": 0,
-    "replies": 0
+    "replies": 2
   },
   "recent": [
+    {
+      "id": "2130571631630389573",
+      "url": "https://x.com/NekoStranding/status/2130571631630389573",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Wed Dec 09 07:53:55 +0000 2026",
+      "created_timestamp": 1796802835,
+      "date_label": "Dec 9, 2026",
+      "text": "卧槽？卧槽？Nano Banana 3 可以原生给图片分层了？带上 Antigravity 就可以生成 live2d 了？",
+      "media": null,
+      "quote": {
+        "id": "2130450398960091426",
+        "url": "https://x.com/de_nier_ai/status/2130450398960091426",
+        "author_name": "AiDeNier（アイデニール）",
+        "author_handle": "de_nier_ai",
+        "text": "あー、これはやってますねぇ！\nローカル生成したイラストを、NanoBanana3でパーツ分けし、AntigravityでLive2D風のアバターを作りました！\nかなり精度高いのでは😳",
+        "media": {
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2130450215299891200/img/U70D-aiQ5B6Ew5Ov.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2130450215299891200/vid/avc1/1472x888/fqpSW1KhDSjQoQqj.mp4?tag=29",
+          "width": 1472,
+          "height": 888
+        }
+      },
+      "likes": 9,
+      "retweets": 0,
+      "replies": 2
+    },
     {
       "id": "2130315679668826122",
       "url": "https://x.com/NekoStranding/status/2130315679668826122",
@@ -42,8 +76,8 @@
         "text": "learn new words. you can only ask for what you can imagine\n\n• coyote time\n• hitstop\n• impact frame\n• perceived latency\n• optimistic UI\n• graceful degradation\n• progressive disclosure\n• information scent\n• liveness\n• deadlock freedom\n• linearizability\n• vacuously true",
         "media": null
       },
-      "likes": 0,
-      "retweets": 0,
+      "likes": 4,
+      "retweets": 1,
       "replies": 0
     },
     {
@@ -69,31 +103,9 @@
           "height": 2215
         }
       },
-      "likes": 1,
+      "likes": 5,
       "retweets": 0,
       "replies": 1
-    },
-    {
-      "id": "2130310176645472464",
-      "url": "https://x.com/NekoStranding/status/2130310176645472464",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Tue Dec 08 14:35:00 +0000 2026",
-      "created_timestamp": 1796740500,
-      "date_label": "Dec 8, 2026",
-      "text": "Gemini 钾 又要更新了？",
-      "media": null,
-      "quote": {
-        "id": "2130264389769183472",
-        "url": "https://x.com/GeminiApp/status/2130264389769183472",
-        "author_name": "Google Gemini",
-        "author_handle": "GeminiApp",
-        "text": "What's better than two bananas",
-        "media": null
-      },
-      "likes": 0,
-      "retweets": 0,
-      "replies": 0
     }
   ],
   "pinned": {
