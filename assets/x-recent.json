@@ -1,127 +1,104 @@
 {
-  "updated_at": "2026-12-11T05:52:19Z",
+  "updated_at": "2026-12-11T23:28:28Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2131223472370229662",
-    "url": "https://x.com/NekoStranding/status/2131223472370229662",
+    "id": "2131402841403396212",
+    "url": "https://x.com/NekoStranding/status/2131402841403396212",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Fri Dec 11 03:04:06 +0000 2026",
-    "created_timestamp": 1796958246,
+    "created_at": "Fri Dec 11 14:56:51 +0000 2026",
+    "created_timestamp": 1797001011,
     "date_label": "Dec 11, 2026",
-    "text": "一篇 Nvidia 参与的物理仿真研究\n\n通讯作者认真的回复了社区想要搞色色游戏的技术需求🤔",
-    "media": {
-      "type": "photo",
-      "thumb_url": "https://pbs.twimg.com/media/HZOgc3PaQAAnXwb.jpg?name=medium",
-      "width": 1080,
-      "height": 569
-    },
+    "text": "这种党同伐异的傻逼嘴脸，就是人类自我毁灭的根源\n\n达里奥之所以费尽心机宣传 AI 是核弹按钮，恰恰就是因为他就是能把毁灭人类的按钮给按下去的那种人",
+    "media": null,
     "quote": {
-      "id": "2130990168622674103",
-      "url": "https://x.com/bdsqlsz/status/2130990168622674103",
-      "author_name": "青龍聖者",
-      "author_handle": "bdsqlsz",
-      "text": "Using the latest AI technology to add more realistic physics to my indie game.\nBased on modifications to the official training code, the weights were trained independently.\nDeriving 3D soft tissue models from 2D clothing using neural networks.",
+      "id": "2131120636642615546",
+      "url": "https://x.com/60Minutes/status/2131120636642615546",
+      "author_name": "60 Minutes",
+      "author_handle": "60Minutes",
+      "text": "Anthropic CEO Dario Amodei says people like Jensen Huang and Mark Zuckerberg don’t understand the complexity of AI systems; that when something goes wrong, it's not as simple as identifying and fixing a bug. \"The issue is that this is a more complex and unpredictable technology,\" he says, and safety precautions must be taken seriously.\n\nWatch the interview Sunday on 60 Minutes.",
       "media": {
         "type": "video",
-        "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2130989932907016193/img/1OuB6HaVM9DEhJv0.jpg?format=jpg&name=medium",
-        "video_url": "https://video.twimg.com/amplify_video/2130989932907016193/vid/avc1/1444x754/7HgjLYZQ0bjwApa0.mp4?tag=29",
-        "width": 1444,
-        "height": 754
+        "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2131120521689317376/img/uMPnGr6BATVrdUwz.jpg?format=jpg&name=medium",
+        "video_url": "https://video.twimg.com/amplify_video/2131120521689317376/vid/avc1/1920x1080/ugyz0tsU68UeoosU.mp4?tag=16",
+        "width": 1920,
+        "height": 1080
       }
     },
-    "likes": 41,
-    "retweets": 2,
-    "replies": 1
+    "likes": 7,
+    "retweets": 0,
+    "replies": 0
   },
   "recent": [
     {
-      "id": "2131223472370229662",
-      "url": "https://x.com/NekoStranding/status/2131223472370229662",
+      "id": "2131402841403396212",
+      "url": "https://x.com/NekoStranding/status/2131402841403396212",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Fri Dec 11 03:04:06 +0000 2026",
-      "created_timestamp": 1796958246,
+      "created_at": "Fri Dec 11 14:56:51 +0000 2026",
+      "created_timestamp": 1797001011,
       "date_label": "Dec 11, 2026",
-      "text": "一篇 Nvidia 参与的物理仿真研究\n\n通讯作者认真的回复了社区想要搞色色游戏的技术需求🤔",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZOgc3PaQAAnXwb.jpg?name=medium",
-        "width": 1080,
-        "height": 569
-      },
-      "quote": {
-        "id": "2130990168622674103",
-        "url": "https://x.com/bdsqlsz/status/2130990168622674103",
-        "author_name": "青龍聖者",
-        "author_handle": "bdsqlsz",
-        "text": "Using the latest AI technology to add more realistic physics to my indie game.\nBased on modifications to the official training code, the weights were trained independently.\nDeriving 3D soft tissue models from 2D clothing using neural networks.",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2130989932907016193/img/1OuB6HaVM9DEhJv0.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2130989932907016193/vid/avc1/1444x754/7HgjLYZQ0bjwApa0.mp4?tag=29",
-          "width": 1444,
-          "height": 754
-        }
-      },
-      "likes": 41,
-      "retweets": 2,
-      "replies": 1
-    },
-    {
-      "id": "2130916962998129034",
-      "url": "https://x.com/NekoStranding/status/2130916962998129034",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Thu Dec 10 06:46:09 +0000 2026",
-      "created_timestamp": 1796885169,
-      "date_label": "Dec 10, 2026",
-      "text": "超 SOTA 级的杏压抑（\n\n做出来就发 Arxiv 吧，人民会记得你🤣",
+      "text": "这种党同伐异的傻逼嘴脸，就是人类自我毁灭的根源\n\n达里奥之所以费尽心机宣传 AI 是核弹按钮，恰恰就是因为他就是能把毁灭人类的按钮给按下去的那种人",
       "media": null,
       "quote": {
-        "id": "2130732572095463614",
-        "url": "https://x.com/Remake___/status/2130732572095463614",
-        "author_name": "Eas0n Bot",
-        "author_handle": "Remake___",
-        "text": "不知道你们懂不懂这种感觉，看着模型在慢慢被微调，loss 越来越低，模型变得越来越性压抑，我心里有种……难以形容的感觉\n\n大概还有半小时训完 3 个 epoch，到时候看一下模型有多性压抑",
+        "id": "2131120636642615546",
+        "url": "https://x.com/60Minutes/status/2131120636642615546",
+        "author_name": "60 Minutes",
+        "author_handle": "60Minutes",
+        "text": "Anthropic CEO Dario Amodei says people like Jensen Huang and Mark Zuckerberg don’t understand the complexity of AI systems; that when something goes wrong, it's not as simple as identifying and fixing a bug. \"The issue is that this is a more complex and unpredictable technology,\" he says, and safety precautions must be taken seriously.\n\nWatch the interview Sunday on 60 Minutes.",
         "media": {
-          "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HZHh6U-aYAAdqti.png?name=medium",
-          "width": 1604,
-          "height": 596
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2131120521689317376/img/uMPnGr6BATVrdUwz.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2131120521689317376/vid/avc1/1920x1080/ugyz0tsU68UeoosU.mp4?tag=16",
+          "width": 1920,
+          "height": 1080
         }
       },
-      "likes": 0,
+      "likes": 7,
       "retweets": 0,
       "replies": 0
     },
     {
-      "id": "2130849447160807882",
-      "url": "https://x.com/NekoStranding/status/2130849447160807882",
+      "id": "2131375632512905518",
+      "url": "https://x.com/NekoStranding/status/2131375632512905518",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Thu Dec 10 02:17:52 +0000 2026",
-      "created_timestamp": 1796869072,
-      "date_label": "Dec 10, 2026",
-      "text": "谷歌不愧是 AI 业界泥头车，这下又轮到做视频 -> 3d 的世界模型公司瑟瑟发抖了",
+      "created_at": "Fri Dec 11 13:08:44 +0000 2026",
+      "created_timestamp": 1796994524,
+      "date_label": "Dec 11, 2026",
+      "text": "额，我们的共同作者，和王虹的前男友，一起吃过饭..？",
+      "media": null,
+      "quote": null,
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0
+    },
+    {
+      "id": "2131339342505533738",
+      "url": "https://x.com/NekoStranding/status/2131339342505533738",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Fri Dec 11 10:44:32 +0000 2026",
+      "created_timestamp": 1796985872,
+      "date_label": "Dec 11, 2026",
+      "text": "完全合理，毫无违和感，就连结局都差不太多...",
       "media": null,
       "quote": {
-        "id": "2130402094209499223",
-        "url": "https://x.com/xikhar/status/2130402094209499223",
-        "author_name": "Shikhar",
-        "author_handle": "xikhar",
-        "text": "Image to 3D with Nano Banana 3\n\nPoint cloud mesh using depth and normal maps\n\nAnd you can relight in real-time",
+        "id": "2131318784782946621",
+        "url": "https://x.com/798145343h/status/2131318784782946621",
+        "author_name": "Gangban",
+        "author_handle": "798145343h",
+        "text": "也是玩到正版了😋\n\n韭鬼女神这一块",
         "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2130400743576543232/img/xGMFmJjC_e2UgwSF.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2130400743576543232/vid/avc1/3018x1720/C9sUl7-bnpqMmrch.mp4?tag=29",
-          "width": 3018,
-          "height": 1720
+          "type": "photo",
+          "thumb_url": "https://pbs.twimg.com/media/HZP3IsHaEAAuBOo.jpg?name=medium",
+          "width": 1280,
+          "height": 724
         }
       },
-      "likes": 2,
+      "likes": 1,
       "retweets": 0,
-      "replies": 1
+      "replies": 0
     }
   ],
   "pinned": {
