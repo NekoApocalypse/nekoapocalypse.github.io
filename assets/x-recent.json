@@ -1,114 +1,124 @@
 {
-  "updated_at": "2026-12-14T14:02:09Z",
+  "updated_at": "2026-12-15T11:26:36Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2132432239950798875",
-    "url": "https://x.com/NekoStranding/status/2132432239950798875",
+    "id": "2132759054720344329",
+    "url": "https://x.com/NekoStranding/status/2132759054720344329",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Mon Dec 14 11:07:19 +0000 2026",
-    "created_timestamp": 1797246439,
-    "date_label": "Dec 14, 2026",
-    "text": "赞美天才哈基米！要的就是这个态度！\n\n我基米，只进不退！！！\n\n就问你别人家哪个模型能做到这个觉悟！！！",
-    "media": null,
+    "created_at": "Tue Dec 15 08:45:58 +0000 2026",
+    "created_timestamp": 1797324358,
+    "date_label": "Dec 15, 2026",
+    "text": "这得花不少token，先生",
+    "media": {
+      "type": "photo",
+      "thumb_url": "https://pbs.twimg.com/media/HZkVDVMasAAP-MV.jpg?name=medium",
+      "width": 1448,
+      "height": 1086
+    },
     "quote": {
-      "id": "2131986647256617257",
-      "url": "https://x.com/kiteciyuan48037/status/2131986647256617257",
-      "author_name": "秋安Kite",
-      "author_handle": "kiteciyuan48037",
-      "text": "定叫她好评如潮😋😋",
+      "id": "2132708501223047503",
+      "url": "https://x.com/Khazix0918/status/2132708501223047503",
+      "author_name": "数字生命卡兹克",
+      "author_handle": "Khazix0918",
+      "text": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。",
       "media": {
         "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZZWiZCbAAAzKdB.jpg?name=medium",
-        "width": 1122,
-        "height": 1402
+        "thumb_url": "https://pbs.twimg.com/media/HZjnE4_aEAAfRTe.jpg?name=medium",
+        "width": 1398,
+        "height": 900
       }
     },
-    "likes": 3,
+    "likes": 1,
     "retweets": 0,
-    "replies": 0
+    "replies": 1
   },
   "recent": [
     {
-      "id": "2132432239950798875",
-      "url": "https://x.com/NekoStranding/status/2132432239950798875",
+      "id": "2132759054720344329",
+      "url": "https://x.com/NekoStranding/status/2132759054720344329",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 14 11:07:19 +0000 2026",
-      "created_timestamp": 1797246439,
-      "date_label": "Dec 14, 2026",
-      "text": "赞美天才哈基米！要的就是这个态度！\n\n我基米，只进不退！！！\n\n就问你别人家哪个模型能做到这个觉悟！！！",
-      "media": null,
+      "created_at": "Tue Dec 15 08:45:58 +0000 2026",
+      "created_timestamp": 1797324358,
+      "date_label": "Dec 15, 2026",
+      "text": "这得花不少token，先生",
+      "media": {
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HZkVDVMasAAP-MV.jpg?name=medium",
+        "width": 1448,
+        "height": 1086
+      },
       "quote": {
-        "id": "2131986647256617257",
-        "url": "https://x.com/kiteciyuan48037/status/2131986647256617257",
-        "author_name": "秋安Kite",
-        "author_handle": "kiteciyuan48037",
-        "text": "定叫她好评如潮😋😋",
+        "id": "2132708501223047503",
+        "url": "https://x.com/Khazix0918/status/2132708501223047503",
+        "author_name": "数字生命卡兹克",
+        "author_handle": "Khazix0918",
+        "text": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。",
         "media": {
           "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HZZWiZCbAAAzKdB.jpg?name=medium",
-          "width": 1122,
-          "height": 1402
+          "thumb_url": "https://pbs.twimg.com/media/HZjnE4_aEAAfRTe.jpg?name=medium",
+          "width": 1398,
+          "height": 900
         }
       },
-      "likes": 3,
+      "likes": 1,
       "retweets": 0,
+      "replies": 1
+    },
+    {
+      "id": "2132752816393601052",
+      "url": "https://x.com/NekoStranding/status/2132752816393601052",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Tue Dec 15 08:21:10 +0000 2026",
+      "created_timestamp": 1797322870,
+      "date_label": "Dec 15, 2026",
+      "text": "脑子是个好东西，我们一定要少用它...",
+      "media": null,
+      "quote": {
+        "id": "2132383025849590021",
+        "url": "https://x.com/alexmichael/status/2132383025849590021",
+        "author_name": "Alex",
+        "author_handle": "alexmichael",
+        "text": "I put together xQc's best moments from his stream into 24 minutes\n\n0:00 - Coding is now a slur\n0:17 - 1,000 VMs make him feel like a god\n0:44 - Doesn't care if you're an expert\n1:02 - He watches an edit of his Claude meltdown\n1:22 - Mega swarm pedal prompt\n1:53 - Can a Neanderthal make a game?\n2:10 - His daily AI slop goal\n2:36 - He crashes out on slop coders\n2:56 - Runs his AI game like a studio\n3:41 - Still doesn't know what git is\n3:55 - Gives Codex app feedback\n4:18 - Tibo juiced the tokens\n4:34 - Mass layoff at his AI studio\n5:04 - AI made a browser game\n5:31 - Wants ElevenLabs in his game\n6:12 - Tries to copy Resident Evil\n6:31 - AI takes over his computer\n6:57 - He feels mogged at prompting\n7:18 - He starts an AI lab group call\n7:47 - Poteto's prompting tips\n8:29 - He pitches an AI horror game\n8:55 - Make the fun part first\n9:17 - Codex vs Claude Code tokens\n9:32 - Thariq used to work at Anthropic\n9:51 - You don't need to swarm everything\n10:04 - He scraps his AI horror game\n10:40 - Will AI fire engineers?\n11:11 - What should kids study?\n11:31 - Games beat computer science?\n11:53 - Rage prompting is entropy\n12:13 - He enters prompt godhood\n12:40 - Agents are burning his tokens\n12:58 - He can't find the agent setting\n13:17 - He mocaps his own dodge roll\n14:28 - Too many agents melt his PC\n15:01 - The AI makes him act\n16:42 - He watches his mocap in game\n17:30 - Last Drive might be game of the year\n18:29 - He plays his own AI game\n18:48 - A garbage prompt comes to life\n19:19 - He tells Codex to hallucinate\n19:46 - Codex pitches a steal-the-moon game\n20:16 - He reaches the final boss\n20:52 - They're all terrible\n21:06 - Playing the hallucinated moon game\n21:23 - Last Drive gets a six out of ten\n21:44 - Last Drive is actually good\n22:01 - The moon game, rebuilt\n22:32 - Gifted 11 million credits\n22:53 - His recap of the day",
+        "media": {
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2132381087686918144/img/zODxDXkAY8N5Kyaw.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2132381087686918144/vid/avc1/1280x720/460Am1YPZQAOqNhg.mp4?tag=29",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "likes": 2,
+      "retweets": 1,
       "replies": 0
     },
     {
-      "id": "2132430007112991082",
-      "url": "https://x.com/NekoStranding/status/2132430007112991082",
+      "id": "2132715206212239573",
+      "url": "https://x.com/NekoStranding/status/2132715206212239573",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 14 10:58:26 +0000 2026",
-      "created_timestamp": 1797245906,
-      "date_label": "Dec 14, 2026",
-      "text": "看得我好馋啊，想要更新我那个万年不用的 vtuber 皮套了",
+      "created_at": "Tue Dec 15 05:51:43 +0000 2026",
+      "created_timestamp": 1797313903,
+      "date_label": "Dec 15, 2026",
+      "text": "草生，Asmon 也跑出来做游戏了\n\n这哥们不是有个中国人女友，还说是什么间谍级别的颜值吗🤔",
       "media": null,
       "quote": {
-        "id": "2132136174231900539",
-        "url": "https://x.com/shino_ojisan/status/2132136174231900539",
-        "author_name": "SHINO",
-        "author_handle": "shino_ojisan",
-        "text": "One illustration → a rigged Live2D model you can load in VTube Studio.\n\nI just released Live2D From Image v1.0, an open-source skill for AI agents. It exports a Live2D Cubism 5 model (.moc3) with textures, physics and VTube Studio settings.\n\nTry the demo in your browser 👇\nhttps://shino369.github.io/live2d-from-image/\n\nSince Nano Banana 3 came out, I’ve seen 30+ posts about turning a single drawing into Live2D. A lot of them used custom WebGL2 engines. I wanted to take my character from a browser demo to a live stream.\n\nSo I built a workflow around PSD2Live that lets you work with your AI agent in plain English, or casually yell like how xQc did.\n\nYou can split the artwork with Nano Banana 3 or run See-through locally if you want to keep the original on your machine. The skill guides your agent through aligning the layers, filling in hidden areas, rigging the model and checking the motion in a WebGL preview.\n\nOne command adds the skill to your agent. You’ll also need PSD2Live for export.\n\npnpm dlx skills add shino369/live2d-from-image --skill live2d-from-image\n\n⭐ Code, examples and setup guide\nhttps://github.com/shino369/live2d-from-image\n\nE-chan (agy-chan) is demo-only. The outfit changes and raised hands in the video use additional artwork.",
+        "id": "2132705216575516887",
+        "url": "https://x.com/BANGYANGYAO/status/2132705216575516887",
+        "author_name": "bobo",
+        "author_handle": "BANGYANGYAO",
+        "text": "XQC后，第二个超级大v从游戏实况开始，直播做游戏。\n做游戏只要几分钟\n一个chatGPT套餐\n\n独立游戏开发者们，会感觉到虚无吗？\n我只能把自己当做第三者的身份来观察，因为我自己也是独立游戏开发者。如果说没有受到冲击是不可能的。\n\n只有第三者的身份才能让自己从里面解离出来。\n虽然我早就有判断结果会这样。",
         "media": {
           "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2132135735067328512/img/bSXxFI8m3o8lOv8A.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2132135735067328512/vid/avc1/1920x1080/TF9d8JRWod71Pu8B.mp4?tag=29",
-          "width": 1920,
-          "height": 1080
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2132703207860371456/img/82Bv-v9s3lkqderP.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2132703207860371456/vid/avc1/1270x716/U2G2NlvaRREGCpso.mp4?tag=29",
+          "width": 1270,
+          "height": 716
         }
       },
-      "likes": 3,
-      "retweets": 0,
-      "replies": 3
-    },
-    {
-      "id": "2132315543470563534",
-      "url": "https://x.com/NekoStranding/status/2132315543470563534",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 14 03:23:36 +0000 2026",
-      "created_timestamp": 1797218616,
-      "date_label": "Dec 14, 2026",
-      "text": "这让我重新思考一个问题... 游戏究竟凭什么好玩？\n\n过去 5 年的游戏我觉得其实是退化了的。2024 最为糟糕，连年度游戏都选不出来。我最近还在玩 Apex，一个 2019 年推出的，「除了好玩之外一无是处」的游戏\n\n在视觉和仿真上堆料显然不是那个真正的答案",
-      "media": null,
-      "quote": {
-        "id": "2132077646934888751",
-        "url": "https://x.com/op7418/status/2132077646934888751",
-        "author_name": "歸藏(guizang.ai)",
-        "author_handle": "op7418",
-        "text": "GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏\n\n可以玩玩试试：https://changfeng-guizang.op7418.chatgpt.site",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2132077094800859136/img/ZtuP2EmbaA0MlGJB.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2132077094800859136/vid/avc1/1920x1080/2UP3bStn7JCnBPPx.mp4?tag=29",
-          "width": 1920,
-          "height": 1080
-        }
-      },
-      "likes": 15,
+      "likes": 0,
       "retweets": 0,
       "replies": 0
     }
