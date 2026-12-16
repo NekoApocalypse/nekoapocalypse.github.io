@@ -1,125 +1,108 @@
 {
-  "updated_at": "2026-12-15T11:26:36Z",
+  "updated_at": "2026-12-16T17:13:21Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2132759054720344329",
-    "url": "https://x.com/NekoStranding/status/2132759054720344329",
+    "id": "2133173309613428805",
+    "url": "https://x.com/NekoStranding/status/2133173309613428805",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Tue Dec 15 08:45:58 +0000 2026",
-    "created_timestamp": 1797324358,
-    "date_label": "Dec 15, 2026",
-    "text": "这得花不少token，先生",
-    "media": {
-      "type": "photo",
-      "thumb_url": "https://pbs.twimg.com/media/HZkVDVMasAAP-MV.jpg?name=medium",
-      "width": 1448,
-      "height": 1086
-    },
+    "created_at": "Wed Dec 16 12:12:04 +0000 2026",
+    "created_timestamp": 1797423124,
+    "date_label": "Dec 16, 2026",
+    "text": "传出去，传出去，把天才哈基米挂上时代广场",
+    "media": null,
     "quote": {
-      "id": "2132708501223047503",
-      "url": "https://x.com/Khazix0918/status/2132708501223047503",
-      "author_name": "数字生命卡兹克",
-      "author_handle": "Khazix0918",
-      "text": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。",
+      "id": "2132808722905010337",
+      "url": "https://x.com/OrangeOrcaDraws/status/2132808722905010337",
+      "author_name": "Orange Orca",
+      "author_handle": "OrangeOrcaDraws",
+      "text": "Meet Gemini-chan at Shibuya Crossing.\n\nWe’re bringing Gemini to one of the world’s busiest intersections.\n\nTrying to find the right exit at Shibuya Station?\nWondering what that handwritten menu says?\nOr looking for a great bowl of ramen before your last train home?\n\nJust look up.\n\nAsk anything.",
       "media": {
         "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZjnE4_aEAAfRTe.jpg?name=medium",
-        "width": 1398,
-        "height": 900
+        "thumb_url": "https://pbs.twimg.com/media/HZlCD0YbQAA-XVo.jpg?name=medium",
+        "width": 3072,
+        "height": 4096
       }
     },
-    "likes": 1,
+    "likes": 4,
     "retweets": 0,
     "replies": 1
   },
   "recent": [
     {
-      "id": "2132759054720344329",
-      "url": "https://x.com/NekoStranding/status/2132759054720344329",
+      "id": "2133173309613428805",
+      "url": "https://x.com/NekoStranding/status/2133173309613428805",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Tue Dec 15 08:45:58 +0000 2026",
-      "created_timestamp": 1797324358,
-      "date_label": "Dec 15, 2026",
-      "text": "这得花不少token，先生",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZkVDVMasAAP-MV.jpg?name=medium",
-        "width": 1448,
-        "height": 1086
-      },
+      "created_at": "Wed Dec 16 12:12:04 +0000 2026",
+      "created_timestamp": 1797423124,
+      "date_label": "Dec 16, 2026",
+      "text": "传出去，传出去，把天才哈基米挂上时代广场",
+      "media": null,
       "quote": {
-        "id": "2132708501223047503",
-        "url": "https://x.com/Khazix0918/status/2132708501223047503",
-        "author_name": "数字生命卡兹克",
-        "author_handle": "Khazix0918",
-        "text": "今天在我公众号评论区看到的最现实的一句话：\n“天才就是 1% 的灵感加 99% 的 Token”\n先生，时代真的变了。",
+        "id": "2132808722905010337",
+        "url": "https://x.com/OrangeOrcaDraws/status/2132808722905010337",
+        "author_name": "Orange Orca",
+        "author_handle": "OrangeOrcaDraws",
+        "text": "Meet Gemini-chan at Shibuya Crossing.\n\nWe’re bringing Gemini to one of the world’s busiest intersections.\n\nTrying to find the right exit at Shibuya Station?\nWondering what that handwritten menu says?\nOr looking for a great bowl of ramen before your last train home?\n\nJust look up.\n\nAsk anything.",
         "media": {
           "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HZjnE4_aEAAfRTe.jpg?name=medium",
-          "width": 1398,
-          "height": 900
+          "thumb_url": "https://pbs.twimg.com/media/HZlCD0YbQAA-XVo.jpg?name=medium",
+          "width": 3072,
+          "height": 4096
         }
       },
-      "likes": 1,
+      "likes": 4,
       "retweets": 0,
       "replies": 1
     },
     {
-      "id": "2132752816393601052",
-      "url": "https://x.com/NekoStranding/status/2132752816393601052",
+      "id": "2133172758242840746",
+      "url": "https://x.com/NekoStranding/status/2133172758242840746",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Tue Dec 15 08:21:10 +0000 2026",
-      "created_timestamp": 1797322870,
-      "date_label": "Dec 15, 2026",
-      "text": "脑子是个好东西，我们一定要少用它...",
+      "created_at": "Wed Dec 16 12:09:52 +0000 2026",
+      "created_timestamp": 1797422992,
+      "date_label": "Dec 16, 2026",
+      "text": "？？？？？？？？？我们 AI 学术圈子真是太优秀了",
       "media": null,
       "quote": {
-        "id": "2132383025849590021",
-        "url": "https://x.com/alexmichael/status/2132383025849590021",
-        "author_name": "Alex",
-        "author_handle": "alexmichael",
-        "text": "I put together xQc's best moments from his stream into 24 minutes\n\n0:00 - Coding is now a slur\n0:17 - 1,000 VMs make him feel like a god\n0:44 - Doesn't care if you're an expert\n1:02 - He watches an edit of his Claude meltdown\n1:22 - Mega swarm pedal prompt\n1:53 - Can a Neanderthal make a game?\n2:10 - His daily AI slop goal\n2:36 - He crashes out on slop coders\n2:56 - Runs his AI game like a studio\n3:41 - Still doesn't know what git is\n3:55 - Gives Codex app feedback\n4:18 - Tibo juiced the tokens\n4:34 - Mass layoff at his AI studio\n5:04 - AI made a browser game\n5:31 - Wants ElevenLabs in his game\n6:12 - Tries to copy Resident Evil\n6:31 - AI takes over his computer\n6:57 - He feels mogged at prompting\n7:18 - He starts an AI lab group call\n7:47 - Poteto's prompting tips\n8:29 - He pitches an AI horror game\n8:55 - Make the fun part first\n9:17 - Codex vs Claude Code tokens\n9:32 - Thariq used to work at Anthropic\n9:51 - You don't need to swarm everything\n10:04 - He scraps his AI horror game\n10:40 - Will AI fire engineers?\n11:11 - What should kids study?\n11:31 - Games beat computer science?\n11:53 - Rage prompting is entropy\n12:13 - He enters prompt godhood\n12:40 - Agents are burning his tokens\n12:58 - He can't find the agent setting\n13:17 - He mocaps his own dodge roll\n14:28 - Too many agents melt his PC\n15:01 - The AI makes him act\n16:42 - He watches his mocap in game\n17:30 - Last Drive might be game of the year\n18:29 - He plays his own AI game\n18:48 - A garbage prompt comes to life\n19:19 - He tells Codex to hallucinate\n19:46 - Codex pitches a steal-the-moon game\n20:16 - He reaches the final boss\n20:52 - They're all terrible\n21:06 - Playing the hallucinated moon game\n21:23 - Last Drive gets a six out of ten\n21:44 - Last Drive is actually good\n22:01 - The moon game, rebuilt\n22:32 - Gifted 11 million credits\n22:53 - His recap of the day",
+        "id": "2133129936957481287",
+        "url": "https://x.com/Ubaste_the_cat/status/2133129936957481287",
+        "author_name": "RESB",
+        "author_handle": "Ubaste_the_cat",
+        "text": "Introducing TITS — Temporally Informed Tissue Simulation.\n\nReal-time neural physics model  to predict how soft tissue deforms, rebounds, and settles.",
         "media": {
           "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2132381087686918144/img/zODxDXkAY8N5Kyaw.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2132381087686918144/vid/avc1/1280x720/460Am1YPZQAOqNhg.mp4?tag=29",
-          "width": 1280,
-          "height": 720
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133129011631140864/img/zymCtThwxk9Itdt-.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2133129011631140864/vid/avc1/2498x1362/Ice1b7aPmL66Td5_.mp4?tag=29",
+          "width": 2498,
+          "height": 1362
         }
       },
-      "likes": 2,
+      "likes": 9,
       "retweets": 1,
       "replies": 0
     },
     {
-      "id": "2132715206212239573",
-      "url": "https://x.com/NekoStranding/status/2132715206212239573",
+      "id": "2133155324081426871",
+      "url": "https://x.com/NekoStranding/status/2133155324081426871",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Tue Dec 15 05:51:43 +0000 2026",
-      "created_timestamp": 1797313903,
-      "date_label": "Dec 15, 2026",
-      "text": "草生，Asmon 也跑出来做游戏了\n\n这哥们不是有个中国人女友，还说是什么间谍级别的颜值吗🤔",
-      "media": null,
-      "quote": {
-        "id": "2132705216575516887",
-        "url": "https://x.com/BANGYANGYAO/status/2132705216575516887",
-        "author_name": "bobo",
-        "author_handle": "BANGYANGYAO",
-        "text": "XQC后，第二个超级大v从游戏实况开始，直播做游戏。\n做游戏只要几分钟\n一个chatGPT套餐\n\n独立游戏开发者们，会感觉到虚无吗？\n我只能把自己当做第三者的身份来观察，因为我自己也是独立游戏开发者。如果说没有受到冲击是不可能的。\n\n只有第三者的身份才能让自己从里面解离出来。\n虽然我早就有判断结果会这样。",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2132703207860371456/img/82Bv-v9s3lkqderP.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2132703207860371456/vid/avc1/1270x716/U2G2NlvaRREGCpso.mp4?tag=29",
-          "width": 1270,
-          "height": 716
-        }
+      "created_at": "Wed Dec 16 11:00:36 +0000 2026",
+      "created_timestamp": 1797418836,
+      "date_label": "Dec 16, 2026",
+      "text": "最近靠咆哮式编程爆红的主播 xqc 绝对不是傻子\n\n他曾经是守望先锋世界杯的 MVP，主力英雄是猩猩，跳点流的大 T。这英雄都不需要瞄准的，纯粹靠智商和意识取胜\n\n这次做 vibe coding 也是，意识流的大胜利",
+      "media": {
+        "type": "video",
+        "thumb_url": "https://pbs.twimg.com/tweet_video_thumb/HZp9cRzagAA3BuA.jpg?format=jpg&name=medium",
+        "video_url": "https://video.twimg.com/tweet_video/HZp9cRzagAA3BuA.mp4",
+        "width": 544,
+        "height": 428
       },
-      "likes": 0,
-      "retweets": 0,
+      "quote": null,
+      "likes": 10,
+      "retweets": 1,
       "replies": 0
     }
   ],
@@ -140,7 +123,7 @@
       "height": 1570
     },
     "quote": null,
-    "likes": 111,
+    "likes": 110,
     "retweets": 10,
     "replies": 23
   }
