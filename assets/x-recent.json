@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-17T00:03:26Z",
+  "updated_at": "2026-12-17T05:51:06Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2133173309613428805",
-    "url": "https://x.com/NekoStranding/status/2133173309613428805",
+    "id": "2133367888534990888",
+    "url": "https://x.com/NekoStranding/status/2133367888534990888",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Wed Dec 16 12:12:04 +0000 2026",
-    "created_timestamp": 1797423124,
-    "date_label": "Dec 16, 2026",
-    "text": "传出去，传出去，把天才哈基米挂上时代广场",
+    "created_at": "Thu Dec 17 01:05:15 +0000 2026",
+    "created_timestamp": 1797469515,
+    "date_label": "Dec 17, 2026",
+    "text": "？万物皆可 bench？",
     "media": null,
     "quote": {
-      "id": "2132808722905010337",
-      "url": "https://x.com/OrangeOrcaDraws/status/2132808722905010337",
-      "author_name": "Orange Orca",
-      "author_handle": "OrangeOrcaDraws",
-      "text": "Meet Gemini-chan at Shibuya Crossing.\n\nWe’re bringing Gemini to one of the world’s busiest intersections.\n\nTrying to find the right exit at Shibuya Station?\nWondering what that handwritten menu says?\nOr looking for a great bowl of ramen before your last train home?\n\nJust look up.\n\nAsk anything.",
+      "id": "2133183874230595745",
+      "url": "https://x.com/Alex_ybuild/status/2133183874230595745",
+      "author_name": "Alex",
+      "author_handle": "Alex_ybuild",
+      "text": "大家好，现在向大家震撼推出性压抑XYY-benchmark。\n\n本次共有52款模型参与，涵盖Gemini、GPT、Claude、Grok、Muse、Doubao（seed）等闭源模型，以及Gemma、Deepseek、GLM、Minimax等开源模型，以及Genshin Impact-7.3。\n\n其中在Azure托管的Kimi-K3.1-pro拿下最压抑的模型，其次原生最压抑的是模型Seed-2.2（Doubao-2.2），而Fable-5.2则是除Genshin Impact-7.3之外最不压抑的模型。\n\nhttps://ybuild.ai/xyy-bench/",
       "media": {
         "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZlCD0YbQAA-XVo.jpg?name=medium",
-        "width": 3072,
-        "height": 4096
+        "thumb_url": "https://pbs.twimg.com/media/HZqXbJgacAAKtNt.jpg?name=medium",
+        "width": 2048,
+        "height": 594
       }
     },
     "likes": 5,
@@ -29,6 +29,55 @@
     "replies": 1
   },
   "recent": [
+    {
+      "id": "2133367888534990888",
+      "url": "https://x.com/NekoStranding/status/2133367888534990888",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Thu Dec 17 01:05:15 +0000 2026",
+      "created_timestamp": 1797469515,
+      "date_label": "Dec 17, 2026",
+      "text": "？万物皆可 bench？",
+      "media": null,
+      "quote": {
+        "id": "2133183874230595745",
+        "url": "https://x.com/Alex_ybuild/status/2133183874230595745",
+        "author_name": "Alex",
+        "author_handle": "Alex_ybuild",
+        "text": "大家好，现在向大家震撼推出性压抑XYY-benchmark。\n\n本次共有52款模型参与，涵盖Gemini、GPT、Claude、Grok、Muse、Doubao（seed）等闭源模型，以及Gemma、Deepseek、GLM、Minimax等开源模型，以及Genshin Impact-7.3。\n\n其中在Azure托管的Kimi-K3.1-pro拿下最压抑的模型，其次原生最压抑的是模型Seed-2.2（Doubao-2.2），而Fable-5.2则是除Genshin Impact-7.3之外最不压抑的模型。\n\nhttps://ybuild.ai/xyy-bench/",
+        "media": {
+          "type": "photo",
+          "thumb_url": "https://pbs.twimg.com/media/HZqXbJgacAAKtNt.jpg?name=medium",
+          "width": 2048,
+          "height": 594
+        }
+      },
+      "likes": 5,
+      "retweets": 0,
+      "replies": 1
+    },
+    {
+      "id": "2133367382332813573",
+      "url": "https://x.com/NekoStranding/status/2133367382332813573",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Thu Dec 17 01:03:14 +0000 2026",
+      "created_timestamp": 1797469394,
+      "date_label": "Dec 17, 2026",
+      "text": "他们已经彻底解决了物理仿真\n\n一个新的时代 —— 物理 AI 时代 —— 正在到来\n\n他们已经将其开源",
+      "media": null,
+      "quote": {
+        "id": "2132915143940202724",
+        "url": "https://x.com/AnkaHeChen/status/2132915143940202724",
+        "author_name": "Dr. Anka He Chen",
+        "author_handle": "AnkaHeChen",
+        "text": "Simulation for everyone, simulation without compromises  and a physics AI that generalizes. The long answer to \"simulation is solved\". https://x.com/i/article/2130423354213720064",
+        "media": null
+      },
+      "likes": 1,
+      "retweets": 0,
+      "replies": 1
+    },
     {
       "id": "2133173309613428805",
       "url": "https://x.com/NekoStranding/status/2133173309613428805",
@@ -54,42 +103,6 @@
       },
       "likes": 5,
       "retweets": 0,
-      "replies": 1
-    },
-    {
-      "id": "2133172758242840746",
-      "url": "https://x.com/NekoStranding/status/2133172758242840746",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Wed Dec 16 12:09:52 +0000 2026",
-      "created_timestamp": 1797422992,
-      "date_label": "Dec 16, 2026",
-      "text": "？？？？？？？？？我们 AI 学术圈子真是太优秀了",
-      "media": null,
-      "quote": null,
-      "likes": 9,
-      "retweets": 1,
-      "replies": 0
-    },
-    {
-      "id": "2133155324081426871",
-      "url": "https://x.com/NekoStranding/status/2133155324081426871",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Wed Dec 16 11:00:36 +0000 2026",
-      "created_timestamp": 1797418836,
-      "date_label": "Dec 16, 2026",
-      "text": "最近靠咆哮式编程爆红的主播 xqc 绝对不是傻子\n\n他曾经是守望先锋世界杯的 MVP，主力英雄是猩猩，跳点流的大 T。这英雄都不需要瞄准的，纯粹靠智商和意识取胜\n\n这次做 vibe coding 也是，意识流的大胜利",
-      "media": {
-        "type": "video",
-        "thumb_url": "https://pbs.twimg.com/tweet_video_thumb/HZp9cRzagAA3BuA.jpg?format=jpg&name=medium",
-        "video_url": "https://video.twimg.com/tweet_video/HZp9cRzagAA3BuA.mp4",
-        "width": 544,
-        "height": 428
-      },
-      "quote": null,
-      "likes": 12,
-      "retweets": 1,
       "replies": 1
     }
   ],
