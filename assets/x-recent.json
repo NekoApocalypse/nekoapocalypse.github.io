@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:13:21Z",
+  "updated_at": "2026-12-17T00:03:26Z",
   "handle": "NekoStranding",
   "latest": {
     "id": "2133173309613428805",
@@ -24,7 +24,7 @@
         "height": 4096
       }
     },
-    "likes": 4,
+    "likes": 5,
     "retweets": 0,
     "replies": 1
   },
@@ -52,7 +52,7 @@
           "height": 4096
         }
       },
-      "likes": 4,
+      "likes": 5,
       "retweets": 0,
       "replies": 1
     },
@@ -66,20 +66,7 @@
       "date_label": "Dec 16, 2026",
       "text": "？？？？？？？？？我们 AI 学术圈子真是太优秀了",
       "media": null,
-      "quote": {
-        "id": "2133129936957481287",
-        "url": "https://x.com/Ubaste_the_cat/status/2133129936957481287",
-        "author_name": "RESB",
-        "author_handle": "Ubaste_the_cat",
-        "text": "Introducing TITS — Temporally Informed Tissue Simulation.\n\nReal-time neural physics model  to predict how soft tissue deforms, rebounds, and settles.",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133129011631140864/img/zymCtThwxk9Itdt-.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2133129011631140864/vid/avc1/2498x1362/Ice1b7aPmL66Td5_.mp4?tag=29",
-          "width": 2498,
-          "height": 1362
-        }
-      },
+      "quote": null,
       "likes": 9,
       "retweets": 1,
       "replies": 0
@@ -101,9 +88,9 @@
         "height": 428
       },
       "quote": null,
-      "likes": 10,
+      "likes": 12,
       "retweets": 1,
-      "replies": 0
+      "replies": 1
     }
   ],
   "pinned": {
