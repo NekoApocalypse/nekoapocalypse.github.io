@@ -1,34 +1,47 @@
 {
-  "updated_at": "2026-12-17T13:01:27Z",
+  "updated_at": "2026-12-17T19:00:03Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2133498433159979229",
-    "url": "https://x.com/NekoStranding/status/2133498433159979229",
+    "id": "2133599263565488272",
+    "url": "https://x.com/NekoStranding/status/2133599263565488272",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Thu Dec 17 09:43:59 +0000 2026",
-    "created_timestamp": 1797500639,
+    "created_at": "Thu Dec 17 16:24:39 +0000 2026",
+    "created_timestamp": 1797524679,
     "date_label": "Dec 17, 2026",
-    "text": "哈基米你这个大串子！",
-    "media": null,
-    "quote": {
-      "id": "2133485842656297060",
-      "url": "https://x.com/klarkxy/status/2133485842656297060",
-      "author_name": "无能的艾薇娜",
-      "author_handle": "klarkxy",
-      "text": "",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZuqEBpaUAA4HH8.jpg?name=medium",
-        "width": 1280,
-        "height": 2772
-      }
+    "text": "有关游戏主播 xQc 靠咆哮式编程拿到了 Tibo 的无限 token 卡这件事（",
+    "media": {
+      "type": "photo",
+      "thumb_url": "https://pbs.twimg.com/media/HZwRNzObIAI6hR9.jpg?name=medium",
+      "width": 1448,
+      "height": 1086
     },
-    "likes": 2,
+    "quote": null,
+    "likes": 4,
     "retweets": 0,
     "replies": 0
   },
   "recent": [
+    {
+      "id": "2133599263565488272",
+      "url": "https://x.com/NekoStranding/status/2133599263565488272",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Thu Dec 17 16:24:39 +0000 2026",
+      "created_timestamp": 1797524679,
+      "date_label": "Dec 17, 2026",
+      "text": "有关游戏主播 xQc 靠咆哮式编程拿到了 Tibo 的无限 token 卡这件事（",
+      "media": {
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HZwRNzObIAI6hR9.jpg?name=medium",
+        "width": 1448,
+        "height": 1086
+      },
+      "quote": null,
+      "likes": 4,
+      "retweets": 0,
+      "replies": 0
+    },
     {
       "id": "2133498433159979229",
       "url": "https://x.com/NekoStranding/status/2133498433159979229",
@@ -81,27 +94,6 @@
         }
       },
       "likes": 0,
-      "retweets": 0,
-      "replies": 0
-    },
-    {
-      "id": "2133497141037564103",
-      "url": "https://x.com/NekoStranding/status/2133497141037564103",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Thu Dec 17 09:38:51 +0000 2026",
-      "created_timestamp": 1797500331,
-      "date_label": "Dec 17, 2026",
-      "text": "发个梵薰儿 gif",
-      "media": {
-        "type": "video",
-        "thumb_url": "https://pbs.twimg.com/tweet_video_thumb/HZu0U5sbQAEu51x.jpg?format=jpg&name=medium",
-        "video_url": "https://video.twimg.com/tweet_video/HZu0U5sbQAEu51x.mp4",
-        "width": 320,
-        "height": 240
-      },
-      "quote": null,
-      "likes": 2,
       "retweets": 0,
       "replies": 0
     }
