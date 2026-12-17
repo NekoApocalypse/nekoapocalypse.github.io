@@ -1,109 +1,109 @@
 {
-  "updated_at": "2026-12-17T05:51:06Z",
+  "updated_at": "2026-12-17T13:01:27Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2133367888534990888",
-    "url": "https://x.com/NekoStranding/status/2133367888534990888",
+    "id": "2133498433159979229",
+    "url": "https://x.com/NekoStranding/status/2133498433159979229",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Thu Dec 17 01:05:15 +0000 2026",
-    "created_timestamp": 1797469515,
+    "created_at": "Thu Dec 17 09:43:59 +0000 2026",
+    "created_timestamp": 1797500639,
     "date_label": "Dec 17, 2026",
-    "text": "？万物皆可 bench？",
+    "text": "哈基米你这个大串子！",
     "media": null,
     "quote": {
-      "id": "2133183874230595745",
-      "url": "https://x.com/Alex_ybuild/status/2133183874230595745",
-      "author_name": "Alex",
-      "author_handle": "Alex_ybuild",
-      "text": "大家好，现在向大家震撼推出性压抑XYY-benchmark。\n\n本次共有52款模型参与，涵盖Gemini、GPT、Claude、Grok、Muse、Doubao（seed）等闭源模型，以及Gemma、Deepseek、GLM、Minimax等开源模型，以及Genshin Impact-7.3。\n\n其中在Azure托管的Kimi-K3.1-pro拿下最压抑的模型，其次原生最压抑的是模型Seed-2.2（Doubao-2.2），而Fable-5.2则是除Genshin Impact-7.3之外最不压抑的模型。\n\nhttps://ybuild.ai/xyy-bench/",
+      "id": "2133485842656297060",
+      "url": "https://x.com/klarkxy/status/2133485842656297060",
+      "author_name": "无能的艾薇娜",
+      "author_handle": "klarkxy",
+      "text": "",
       "media": {
         "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZqXbJgacAAKtNt.jpg?name=medium",
-        "width": 2048,
-        "height": 594
+        "thumb_url": "https://pbs.twimg.com/media/HZuqEBpaUAA4HH8.jpg?name=medium",
+        "width": 1280,
+        "height": 2772
       }
     },
-    "likes": 5,
+    "likes": 2,
     "retweets": 0,
-    "replies": 1
+    "replies": 0
   },
   "recent": [
     {
-      "id": "2133367888534990888",
-      "url": "https://x.com/NekoStranding/status/2133367888534990888",
+      "id": "2133498433159979229",
+      "url": "https://x.com/NekoStranding/status/2133498433159979229",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Thu Dec 17 01:05:15 +0000 2026",
-      "created_timestamp": 1797469515,
+      "created_at": "Thu Dec 17 09:43:59 +0000 2026",
+      "created_timestamp": 1797500639,
       "date_label": "Dec 17, 2026",
-      "text": "？万物皆可 bench？",
+      "text": "哈基米你这个大串子！",
       "media": null,
       "quote": {
-        "id": "2133183874230595745",
-        "url": "https://x.com/Alex_ybuild/status/2133183874230595745",
-        "author_name": "Alex",
-        "author_handle": "Alex_ybuild",
-        "text": "大家好，现在向大家震撼推出性压抑XYY-benchmark。\n\n本次共有52款模型参与，涵盖Gemini、GPT、Claude、Grok、Muse、Doubao（seed）等闭源模型，以及Gemma、Deepseek、GLM、Minimax等开源模型，以及Genshin Impact-7.3。\n\n其中在Azure托管的Kimi-K3.1-pro拿下最压抑的模型，其次原生最压抑的是模型Seed-2.2（Doubao-2.2），而Fable-5.2则是除Genshin Impact-7.3之外最不压抑的模型。\n\nhttps://ybuild.ai/xyy-bench/",
+        "id": "2133485842656297060",
+        "url": "https://x.com/klarkxy/status/2133485842656297060",
+        "author_name": "无能的艾薇娜",
+        "author_handle": "klarkxy",
+        "text": "",
         "media": {
           "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HZqXbJgacAAKtNt.jpg?name=medium",
-          "width": 2048,
-          "height": 594
+          "thumb_url": "https://pbs.twimg.com/media/HZuqEBpaUAA4HH8.jpg?name=medium",
+          "width": 1280,
+          "height": 2772
         }
       },
-      "likes": 5,
+      "likes": 2,
       "retweets": 0,
-      "replies": 1
+      "replies": 0
     },
     {
-      "id": "2133367382332813573",
-      "url": "https://x.com/NekoStranding/status/2133367382332813573",
+      "id": "2133498028661031178",
+      "url": "https://x.com/NekoStranding/status/2133498028661031178",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Thu Dec 17 01:03:14 +0000 2026",
-      "created_timestamp": 1797469394,
+      "created_at": "Thu Dec 17 09:42:23 +0000 2026",
+      "created_timestamp": 1797500543,
       "date_label": "Dec 17, 2026",
-      "text": "他们已经彻底解决了物理仿真\n\n一个新的时代 —— 物理 AI 时代 —— 正在到来\n\n他们已经将其开源",
+      "text": "？？？？？？？\n还能这么用",
       "media": null,
       "quote": {
-        "id": "2132915143940202724",
-        "url": "https://x.com/AnkaHeChen/status/2132915143940202724",
-        "author_name": "Dr. Anka He Chen",
-        "author_handle": "AnkaHeChen",
-        "text": "Simulation for everyone, simulation without compromises  and a physics AI that generalizes. The long answer to \"simulation is solved\". https://x.com/i/article/2130423354213720064",
-        "media": null
-      },
-      "likes": 1,
-      "retweets": 0,
-      "replies": 1
-    },
-    {
-      "id": "2133173309613428805",
-      "url": "https://x.com/NekoStranding/status/2133173309613428805",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Wed Dec 16 12:12:04 +0000 2026",
-      "created_timestamp": 1797423124,
-      "date_label": "Dec 16, 2026",
-      "text": "传出去，传出去，把天才哈基米挂上时代广场",
-      "media": null,
-      "quote": {
-        "id": "2132808722905010337",
-        "url": "https://x.com/OrangeOrcaDraws/status/2132808722905010337",
-        "author_name": "Orange Orca",
-        "author_handle": "OrangeOrcaDraws",
-        "text": "Meet Gemini-chan at Shibuya Crossing.\n\nWe’re bringing Gemini to one of the world’s busiest intersections.\n\nTrying to find the right exit at Shibuya Station?\nWondering what that handwritten menu says?\nOr looking for a great bowl of ramen before your last train home?\n\nJust look up.\n\nAsk anything.",
+        "id": "2133243993173758289",
+        "url": "https://x.com/skalskip92/status/2133243993173758289",
+        "author_name": "SkalskiP",
+        "author_handle": "skalskip92",
+        "text": "real-time meme classification with Gemini Decision 2\n\nI just pass a webcam frame and a list of meme names to the API. it returns probabilities for each meme. ~480ms per request.",
         "media": {
-          "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HZlCD0YbQAA-XVo.jpg?name=medium",
-          "width": 3072,
-          "height": 4096
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133243603375751168/img/e9WssYQRXgE-o3cB.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2133243603375751168/vid/avc1/1662x1080/XwS3bvWrE1_CO9PC.mp4?tag=29",
+          "width": 1662,
+          "height": 1080
         }
       },
-      "likes": 5,
+      "likes": 0,
       "retweets": 0,
-      "replies": 1
+      "replies": 0
+    },
+    {
+      "id": "2133497141037564103",
+      "url": "https://x.com/NekoStranding/status/2133497141037564103",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Thu Dec 17 09:38:51 +0000 2026",
+      "created_timestamp": 1797500331,
+      "date_label": "Dec 17, 2026",
+      "text": "发个梵薰儿 gif",
+      "media": {
+        "type": "video",
+        "thumb_url": "https://pbs.twimg.com/tweet_video_thumb/HZu0U5sbQAEu51x.jpg?format=jpg&name=medium",
+        "video_url": "https://video.twimg.com/tweet_video/HZu0U5sbQAEu51x.mp4",
+        "width": 320,
+        "height": 240
+      },
+      "quote": null,
+      "likes": 2,
+      "retweets": 0,
+      "replies": 0
     }
   ],
   "pinned": {
