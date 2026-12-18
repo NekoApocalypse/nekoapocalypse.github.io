@@ -1,27 +1,63 @@
 {
-  "updated_at": "2026-12-18T12:43:27Z",
+  "updated_at": "2026-12-18T18:53:33Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2133796438564082076",
-    "url": "https://x.com/NekoStranding/status/2133796438564082076",
+    "id": "2133920021713912179",
+    "url": "https://x.com/NekoStranding/status/2133920021713912179",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Fri Dec 18 05:28:09 +0000 2026",
-    "created_timestamp": 1797571689,
+    "created_at": "Fri Dec 18 13:39:14 +0000 2026",
+    "created_timestamp": 1797601154,
     "date_label": "Dec 18, 2026",
-    "text": "噫！好！我们中了！\n\n上 ICLR 了！",
-    "media": {
-      "type": "photo",
-      "thumb_url": "https://pbs.twimg.com/media/HZzEjK6bgAAze9F.jpg?name=medium",
-      "width": 380,
-      "height": 186
+    "text": "我靠，可灵这么牛逼的吗",
+    "media": null,
+    "quote": {
+      "id": "2133852341086699979",
+      "url": "https://x.com/nbykos/status/2133852341086699979",
+      "author_name": "NOBU",
+      "author_handle": "nbykos",
+      "text": "溶ける？溶けない？\nKling 4.5 Previewの検証 no. 15\n\n溶ける\nシンプルなデザインなら行けるかと思ったけど線中心のものは溶けやすい\nただこれくらいならAstraで改修できると思う",
+      "media": {
+        "type": "video",
+        "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133851907206897664/img/oKQ97ZDkgRe5Dxel.jpg?format=jpg&name=medium",
+        "video_url": "https://video.twimg.com/amplify_video/2133851907206897664/vid/avc1/1288x1608/4OCndgHCDkj_iPkd.mp4?tag=29",
+        "width": 1288,
+        "height": 1608
+      }
     },
-    "quote": null,
-    "likes": 30,
+    "likes": 2,
     "retweets": 0,
-    "replies": 5
+    "replies": 0
   },
   "recent": [
+    {
+      "id": "2133920021713912179",
+      "url": "https://x.com/NekoStranding/status/2133920021713912179",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Fri Dec 18 13:39:14 +0000 2026",
+      "created_timestamp": 1797601154,
+      "date_label": "Dec 18, 2026",
+      "text": "我靠，可灵这么牛逼的吗",
+      "media": null,
+      "quote": {
+        "id": "2133852341086699979",
+        "url": "https://x.com/nbykos/status/2133852341086699979",
+        "author_name": "NOBU",
+        "author_handle": "nbykos",
+        "text": "溶ける？溶けない？\nKling 4.5 Previewの検証 no. 15\n\n溶ける\nシンプルなデザインなら行けるかと思ったけど線中心のものは溶けやすい\nただこれくらいならAstraで改修できると思う",
+        "media": {
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133851907206897664/img/oKQ97ZDkgRe5Dxel.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2133851907206897664/vid/avc1/1288x1608/4OCndgHCDkj_iPkd.mp4?tag=29",
+          "width": 1288,
+          "height": 1608
+        }
+      },
+      "likes": 2,
+      "retweets": 0,
+      "replies": 0
+    },
     {
       "id": "2133796438564082076",
       "url": "https://x.com/NekoStranding/status/2133796438564082076",
@@ -38,9 +74,9 @@
         "height": 186
       },
       "quote": null,
-      "likes": 30,
+      "likes": 49,
       "retweets": 0,
-      "replies": 5
+      "replies": 8
     },
     {
       "id": "2133792990955209012",
@@ -67,34 +103,6 @@
         }
       },
       "likes": 2,
-      "retweets": 0,
-      "replies": 0
-    },
-    {
-      "id": "2133764624474657259",
-      "url": "https://x.com/NekoStranding/status/2133764624474657259",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Fri Dec 18 03:21:44 +0000 2026",
-      "created_timestamp": 1797564104,
-      "date_label": "Dec 18, 2026",
-      "text": "像素风真是好啊...",
-      "media": null,
-      "quote": {
-        "id": "2133515643513393580",
-        "url": "https://x.com/aiiii498/status/2133515643513393580",
-        "author_name": "Yarry",
-        "author_handle": "aiiii498",
-        "text": "最近不是故意不回评论\n\n因为要处理家里的事情比较慢，抱歉",
-        "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133515602006564864/img/vNO3tpKTGR-hEaEy.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2133515602006564864/vid/avc1/1920x1080/pRSnTUcn8x0PmQj5.mp4?tag=29",
-          "width": 1920,
-          "height": 1080
-        }
-      },
-      "likes": 0,
       "retweets": 0,
       "replies": 0
     }
