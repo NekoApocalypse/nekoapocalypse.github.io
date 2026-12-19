@@ -1,107 +1,85 @@
 {
-  "updated_at": "2026-12-19T12:03:46Z",
+  "updated_at": "2026-12-19T21:16:42Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2134247268039717068",
-    "url": "https://x.com/NekoStranding/status/2134247268039717068",
+    "id": "2134301982831911367",
+    "url": "https://x.com/NekoStranding/status/2134301982831911367",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Sat Dec 19 11:19:35 +0000 2026",
-    "created_timestamp": 1797679175,
+    "created_at": "Sat Dec 19 14:57:00 +0000 2026",
+    "created_timestamp": 1797692220,
     "date_label": "Dec 19, 2026",
-    "text": "From vibe coding to vibe learning",
+    "text": "我朋友说要让小孩上豆包大学",
     "media": null,
-    "quote": {
-      "id": "2134176419932717538",
-      "url": "https://x.com/bdsqlsz/status/2134176419932717538",
-      "author_name": "青龍聖者",
-      "author_handle": "bdsqlsz",
-      "text": "Before AI\nAfter AI",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZ4eEUpaUAACa2I.jpg?name=medium",
-        "width": 1186,
-        "height": 832
-      }
-    },
-    "likes": 1,
+    "quote": null,
+    "likes": 0,
     "retweets": 0,
     "replies": 0
   },
   "recent": [
     {
-      "id": "2134247268039717068",
-      "url": "https://x.com/NekoStranding/status/2134247268039717068",
+      "id": "2134301982831911367",
+      "url": "https://x.com/NekoStranding/status/2134301982831911367",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Sat Dec 19 11:19:35 +0000 2026",
-      "created_timestamp": 1797679175,
+      "created_at": "Sat Dec 19 14:57:00 +0000 2026",
+      "created_timestamp": 1797692220,
       "date_label": "Dec 19, 2026",
-      "text": "From vibe coding to vibe learning",
+      "text": "我朋友说要让小孩上豆包大学",
       "media": null,
-      "quote": {
-        "id": "2134176419932717538",
-        "url": "https://x.com/bdsqlsz/status/2134176419932717538",
-        "author_name": "青龍聖者",
-        "author_handle": "bdsqlsz",
-        "text": "Before AI\nAfter AI",
-        "media": {
-          "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HZ4eEUpaUAACa2I.jpg?name=medium",
-          "width": 1186,
-          "height": 832
-        }
-      },
-      "likes": 1,
-      "retweets": 0,
-      "replies": 0
-    },
-    {
-      "id": "2134246405615309074",
-      "url": "https://x.com/NekoStranding/status/2134246405615309074",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Sat Dec 19 11:16:10 +0000 2026",
-      "created_timestamp": 1797678970,
-      "date_label": "Dec 19, 2026",
-      "text": "梁宁这本《真需求》真是太厉害了。我甚至觉得这是某种不会被 AI 取代的东西\n\n这书看上去是讲产品，但其实是讲商业。不仅是讲商业，而且把中国互联网 20 年发展的视角也讲了。不仅是讲发展，而且还把背后的人、模式和「心力」这种源动力也给讲了。实在是太厉害了。\n\n需求是公共的，能力是趋同的，但驱动市场和产品永不停滞的发展的东西是什么呢... 这本书在讲一个很接近「道」的东西。",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZ5dyl4bgAArMlr.jpg?name=medium",
-        "width": 1296,
-        "height": 1846
-      },
       "quote": null,
       "likes": 0,
       "retweets": 0,
-      "replies": 1
+      "replies": 0
     },
     {
-      "id": "2134238962839654465",
-      "url": "https://x.com/NekoStranding/status/2134238962839654465",
+      "id": "2134268839919767851",
+      "url": "https://x.com/NekoStranding/status/2134268839919767851",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Sat Dec 19 10:46:35 +0000 2026",
-      "created_timestamp": 1797677195,
+      "created_at": "Sat Dec 19 12:45:18 +0000 2026",
+      "created_timestamp": 1797684318,
       "date_label": "Dec 19, 2026",
-      "text": "求助万能的 X 友，谁能给我解释一下 Orca 好在哪？\n\n自从 Claude Code 之后我就成了命令行原教旨主义者，ide 啥的都已经不看了，纯粹拿来当 Markdown 阅读器的",
+      "text": "这文章确实有点意思诶：\n\n为了欺骗裁判，模型先学会了欺骗自己\n\n感觉和贵人类也挺像的。如果我们和人沟通的时候，总是拿「自圆其说」作为标准，那么像我们汇报的人也会学会更精巧的自圆其说，而不是把事做好...\n\n体制内的「留痕病」，大概就是这么来的吧（",
       "media": null,
       "quote": {
-        "id": "2134114078742491151",
-        "url": "https://x.com/JinjingLiang/status/2134114078742491151",
-        "author_name": "Jinjing Liang",
-        "author_handle": "JinjingLiang",
-        "text": "🤯 Orca just bypassed VS Code on GitHub",
+        "id": "2133995384284533234",
+        "url": "https://x.com/OwainEvans_UK/status/2133995384284533234",
+        "author_name": "Owain Evans",
+        "author_handle": "OwainEvans_UK",
+        "text": "New paper:\nTrain a model via RL with biased rewards, and black & whitebox monitors usually catch it.\nAdd an LLM quality judge that grades the model’s explanations (but not CoT), and monitors mostly fail!\n\nOur hypothesis: to fool the judge, the model learns to fool itself.",
         "media": {
           "type": "photo",
-          "thumb_url": "https://pbs.twimg.com/media/HZ3lIBbb0AARkZf.jpg?name=medium",
-          "width": 956,
-          "height": 651
+          "thumb_url": "https://pbs.twimg.com/media/HZ15fjpbsAANbcM.jpg?name=medium",
+          "width": 1692,
+          "height": 930
         }
+      },
+      "likes": 2,
+      "retweets": 0,
+      "replies": 0
+    },
+    {
+      "id": "2134268242676064567",
+      "url": "https://x.com/NekoStranding/status/2134268242676064567",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Sat Dec 19 12:42:56 +0000 2026",
+      "created_timestamp": 1797684176,
+      "date_label": "Dec 19, 2026",
+      "text": "非常本质，一个新时代即将到来",
+      "media": null,
+      "quote": {
+        "id": "2133694117138071787",
+        "url": "https://x.com/dongxi_nlp/status/2133694117138071787",
+        "author_name": "Dongxi 东锡 NLP",
+        "author_handle": "dongxi_nlp",
+        "text": "2026 年度 AI 大事记和选词\n\n一月：Claude Code, Codex\n二月：Claw, Molt, Personal Agent\n三月：中转站，Auto Research, Skills\n四月：Claude Code leak, DeepSeek-V4\n五月：Harness\n六月：Fable 5\n七月：Loop\n八月：Sovereign AI, Open Model Economy\n九月：GPT-6 Astra, Decision Model, Opus 5.5\n十月：Reset\n十一月：Jensen Huang, Pace AI, Genimi Neon\n十二月：Completely Solved",
+        "media": null
       },
       "likes": 0,
       "retweets": 0,
-      "replies": 0
+      "replies": 1
     }
   ],
   "pinned": {
