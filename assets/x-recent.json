@@ -1,108 +1,105 @@
 {
-  "updated_at": "2026-12-18T18:53:33Z",
+  "updated_at": "2026-12-19T12:03:46Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2133920021713912179",
-    "url": "https://x.com/NekoStranding/status/2133920021713912179",
+    "id": "2134247268039717068",
+    "url": "https://x.com/NekoStranding/status/2134247268039717068",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Fri Dec 18 13:39:14 +0000 2026",
-    "created_timestamp": 1797601154,
-    "date_label": "Dec 18, 2026",
-    "text": "我靠，可灵这么牛逼的吗",
+    "created_at": "Sat Dec 19 11:19:35 +0000 2026",
+    "created_timestamp": 1797679175,
+    "date_label": "Dec 19, 2026",
+    "text": "From vibe coding to vibe learning",
     "media": null,
     "quote": {
-      "id": "2133852341086699979",
-      "url": "https://x.com/nbykos/status/2133852341086699979",
-      "author_name": "NOBU",
-      "author_handle": "nbykos",
-      "text": "溶ける？溶けない？\nKling 4.5 Previewの検証 no. 15\n\n溶ける\nシンプルなデザインなら行けるかと思ったけど線中心のものは溶けやすい\nただこれくらいならAstraで改修できると思う",
+      "id": "2134176419932717538",
+      "url": "https://x.com/bdsqlsz/status/2134176419932717538",
+      "author_name": "青龍聖者",
+      "author_handle": "bdsqlsz",
+      "text": "Before AI\nAfter AI",
       "media": {
-        "type": "video",
-        "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133851907206897664/img/oKQ97ZDkgRe5Dxel.jpg?format=jpg&name=medium",
-        "video_url": "https://video.twimg.com/amplify_video/2133851907206897664/vid/avc1/1288x1608/4OCndgHCDkj_iPkd.mp4?tag=29",
-        "width": 1288,
-        "height": 1608
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HZ4eEUpaUAACa2I.jpg?name=medium",
+        "width": 1186,
+        "height": 832
       }
     },
-    "likes": 2,
+    "likes": 1,
     "retweets": 0,
     "replies": 0
   },
   "recent": [
     {
-      "id": "2133920021713912179",
-      "url": "https://x.com/NekoStranding/status/2133920021713912179",
+      "id": "2134247268039717068",
+      "url": "https://x.com/NekoStranding/status/2134247268039717068",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Fri Dec 18 13:39:14 +0000 2026",
-      "created_timestamp": 1797601154,
-      "date_label": "Dec 18, 2026",
-      "text": "我靠，可灵这么牛逼的吗",
+      "created_at": "Sat Dec 19 11:19:35 +0000 2026",
+      "created_timestamp": 1797679175,
+      "date_label": "Dec 19, 2026",
+      "text": "From vibe coding to vibe learning",
       "media": null,
       "quote": {
-        "id": "2133852341086699979",
-        "url": "https://x.com/nbykos/status/2133852341086699979",
-        "author_name": "NOBU",
-        "author_handle": "nbykos",
-        "text": "溶ける？溶けない？\nKling 4.5 Previewの検証 no. 15\n\n溶ける\nシンプルなデザインなら行けるかと思ったけど線中心のものは溶けやすい\nただこれくらいならAstraで改修できると思う",
+        "id": "2134176419932717538",
+        "url": "https://x.com/bdsqlsz/status/2134176419932717538",
+        "author_name": "青龍聖者",
+        "author_handle": "bdsqlsz",
+        "text": "Before AI\nAfter AI",
         "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133851907206897664/img/oKQ97ZDkgRe5Dxel.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2133851907206897664/vid/avc1/1288x1608/4OCndgHCDkj_iPkd.mp4?tag=29",
-          "width": 1288,
-          "height": 1608
+          "type": "photo",
+          "thumb_url": "https://pbs.twimg.com/media/HZ4eEUpaUAACa2I.jpg?name=medium",
+          "width": 1186,
+          "height": 832
         }
       },
-      "likes": 2,
+      "likes": 1,
       "retweets": 0,
       "replies": 0
     },
     {
-      "id": "2133796438564082076",
-      "url": "https://x.com/NekoStranding/status/2133796438564082076",
+      "id": "2134246405615309074",
+      "url": "https://x.com/NekoStranding/status/2134246405615309074",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Fri Dec 18 05:28:09 +0000 2026",
-      "created_timestamp": 1797571689,
-      "date_label": "Dec 18, 2026",
-      "text": "噫！好！我们中了！\n\n上 ICLR 了！",
+      "created_at": "Sat Dec 19 11:16:10 +0000 2026",
+      "created_timestamp": 1797678970,
+      "date_label": "Dec 19, 2026",
+      "text": "梁宁这本《真需求》真是太厉害了。我甚至觉得这是某种不会被 AI 取代的东西\n\n这书看上去是讲产品，但其实是讲商业。不仅是讲商业，而且把中国互联网 20 年发展的视角也讲了。不仅是讲发展，而且还把背后的人、模式和「心力」这种源动力也给讲了。实在是太厉害了。\n\n需求是公共的，能力是趋同的，但驱动市场和产品永不停滞的发展的东西是什么呢... 这本书在讲一个很接近「道」的东西。",
       "media": {
         "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HZzEjK6bgAAze9F.jpg?name=medium",
-        "width": 380,
-        "height": 186
+        "thumb_url": "https://pbs.twimg.com/media/HZ5dyl4bgAArMlr.jpg?name=medium",
+        "width": 1296,
+        "height": 1846
       },
       "quote": null,
-      "likes": 49,
+      "likes": 0,
       "retweets": 0,
-      "replies": 8
+      "replies": 1
     },
     {
-      "id": "2133792990955209012",
-      "url": "https://x.com/NekoStranding/status/2133792990955209012",
+      "id": "2134238962839654465",
+      "url": "https://x.com/NekoStranding/status/2134238962839654465",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Fri Dec 18 05:14:27 +0000 2026",
-      "created_timestamp": 1797570867,
-      "date_label": "Dec 18, 2026",
-      "text": "这也是柔性仿真？",
+      "created_at": "Sat Dec 19 10:46:35 +0000 2026",
+      "created_timestamp": 1797677195,
+      "date_label": "Dec 19, 2026",
+      "text": "求助万能的 X 友，谁能给我解释一下 Orca 好在哪？\n\n自从 Claude Code 之后我就成了命令行原教旨主义者，ide 啥的都已经不看了，纯粹拿来当 Markdown 阅读器的",
       "media": null,
       "quote": {
-        "id": "2133669341015282042",
-        "url": "https://x.com/CST_negi/status/2133669341015282042",
-        "author_name": "ねぎぽよし",
-        "author_handle": "CST_negi",
-        "text": "VR紐パン物理",
+        "id": "2134114078742491151",
+        "url": "https://x.com/JinjingLiang/status/2134114078742491151",
+        "author_name": "Jinjing Liang",
+        "author_handle": "JinjingLiang",
+        "text": "🤯 Orca just bypassed VS Code on GitHub",
         "media": {
-          "type": "video",
-          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2133666911678554112/img/aJzJ8sbj-_s50dhC.jpg?format=jpg&name=medium",
-          "video_url": "https://video.twimg.com/amplify_video/2133666911678554112/vid/avc1/1280x720/_mhv1a8q8xMm4q2h.mp4?tag=14",
-          "width": 1920,
-          "height": 1080
+          "type": "photo",
+          "thumb_url": "https://pbs.twimg.com/media/HZ3lIBbb0AARkZf.jpg?name=medium",
+          "width": 956,
+          "height": 651
         }
       },
-      "likes": 2,
+      "likes": 0,
       "retweets": 0,
       "replies": 0
     }
@@ -124,7 +121,7 @@
       "height": 1570
     },
     "quote": null,
-    "likes": 110,
+    "likes": 112,
     "retweets": 10,
     "replies": 23
   }
