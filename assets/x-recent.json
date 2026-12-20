@@ -1,22 +1,61 @@
 {
-  "updated_at": "2026-12-19T21:16:42Z",
+  "updated_at": "2026-12-20T08:09:00Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2134301982831911367",
-    "url": "https://x.com/NekoStranding/status/2134301982831911367",
+    "id": "2134456946187292732",
+    "url": "https://x.com/NekoStranding/status/2134456946187292732",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Sat Dec 19 14:57:00 +0000 2026",
-    "created_timestamp": 1797692220,
-    "date_label": "Dec 19, 2026",
-    "text": "我朋友说要让小孩上豆包大学",
+    "created_at": "Sun Dec 20 01:12:46 +0000 2026",
+    "created_timestamp": 1797729166,
+    "date_label": "Dec 20, 2026",
+    "text": "AI Safety 很重要，但给一些人和组织戴上一个「安全组织」的帽子，就会催生出来一群到处煽风点火的神棍\n\n产业安全的前提是充分博弈，不是搞运动",
     "media": null,
-    "quote": null,
-    "likes": 0,
+    "quote": {
+      "id": "2134403286757429742",
+      "url": "https://x.com/dongxi_nlp/status/2134403286757429742",
+      "author_name": "Dongxi 东锡 NLP",
+      "author_handle": "dongxi_nlp",
+      "text": "这个 thread 读的让我感到恶心。\n\n贴出 Neel 的学术污点，2026年年度最恶心论文，用轮子做benchmark，来攻击中国开放模型，哦，当然冠之 AI safety 研究。\n\n这种投机分子的话，为什么要信他半句？",
+      "media": {
+        "type": "photo",
+        "thumb_url": "https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V.jpg?name=medium",
+        "width": 1170,
+        "height": 1226
+      }
+    },
+    "likes": 7,
     "retweets": 0,
-    "replies": 0
+    "replies": 1
   },
   "recent": [
+    {
+      "id": "2134456946187292732",
+      "url": "https://x.com/NekoStranding/status/2134456946187292732",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Sun Dec 20 01:12:46 +0000 2026",
+      "created_timestamp": 1797729166,
+      "date_label": "Dec 20, 2026",
+      "text": "AI Safety 很重要，但给一些人和组织戴上一个「安全组织」的帽子，就会催生出来一群到处煽风点火的神棍\n\n产业安全的前提是充分博弈，不是搞运动",
+      "media": null,
+      "quote": {
+        "id": "2134403286757429742",
+        "url": "https://x.com/dongxi_nlp/status/2134403286757429742",
+        "author_name": "Dongxi 东锡 NLP",
+        "author_handle": "dongxi_nlp",
+        "text": "这个 thread 读的让我感到恶心。\n\n贴出 Neel 的学术污点，2026年年度最恶心论文，用轮子做benchmark，来攻击中国开放模型，哦，当然冠之 AI safety 研究。\n\n这种投机分子的话，为什么要信他半句？",
+        "media": {
+          "type": "photo",
+          "thumb_url": "https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V.jpg?name=medium",
+          "width": 1170,
+          "height": 1226
+        }
+      },
+      "likes": 7,
+      "retweets": 0,
+      "replies": 1
+    },
     {
       "id": "2134301982831911367",
       "url": "https://x.com/NekoStranding/status/2134301982831911367",
@@ -58,28 +97,6 @@
       "likes": 2,
       "retweets": 0,
       "replies": 0
-    },
-    {
-      "id": "2134268242676064567",
-      "url": "https://x.com/NekoStranding/status/2134268242676064567",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Sat Dec 19 12:42:56 +0000 2026",
-      "created_timestamp": 1797684176,
-      "date_label": "Dec 19, 2026",
-      "text": "非常本质，一个新时代即将到来",
-      "media": null,
-      "quote": {
-        "id": "2133694117138071787",
-        "url": "https://x.com/dongxi_nlp/status/2133694117138071787",
-        "author_name": "Dongxi 东锡 NLP",
-        "author_handle": "dongxi_nlp",
-        "text": "2026 年度 AI 大事记和选词\n\n一月：Claude Code, Codex\n二月：Claw, Molt, Personal Agent\n三月：中转站，Auto Research, Skills\n四月：Claude Code leak, DeepSeek-V4\n五月：Harness\n六月：Fable 5\n七月：Loop\n八月：Sovereign AI, Open Model Economy\n九月：GPT-6 Astra, Decision Model, Opus 5.5\n十月：Reset\n十一月：Jensen Huang, Pace AI, Genimi Neon\n十二月：Completely Solved",
-        "media": null
-      },
-      "likes": 0,
-      "retweets": 0,
-      "replies": 1
     }
   ],
   "pinned": {
