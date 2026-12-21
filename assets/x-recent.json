@@ -1,29 +1,51 @@
 {
-  "updated_at": "2026-12-21T05:38:25Z",
+  "updated_at": "2026-12-21T15:17:55Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2134871707232227778",
-    "url": "https://x.com/NekoStranding/status/2134871707232227778",
+    "id": "2134890176635896026",
+    "url": "https://x.com/NekoStranding/status/2134890176635896026",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Mon Dec 21 04:40:53 +0000 2026",
-    "created_timestamp": 1797828053,
+    "created_at": "Mon Dec 21 05:54:17 +0000 2026",
+    "created_timestamp": 1797832457,
     "date_label": "Dec 21, 2026",
-    "text": "看小登理论，当小登！\n\n千万不要把自己之前的手感和积累过分当回事。新时代，新规则，我们都是小登",
+    "text": "非常好的思路。Super input 让数据的输入不再占用用户的注意力，而是由 AI 自己决定关注什么；Minimum output 让 AI 自己决定该输出什么，让用户每次都能放心的把注意力给到关键输出上",
     "media": null,
     "quote": {
-      "id": "2134869809040883744",
-      "url": "https://x.com/mizorewww/status/2134869809040883744",
-      "author_name": "雨夹雪❄️",
-      "author_handle": "mizorewww",
-      "text": "2027年将会是小登最能翻身的一年。\n\n老登如果进不了AI世界，就让他们继续活在自己的固执里吧。中登以为自己拥有十几年SFT和RLVR，拥有丰富上下文，殊不知这些经验很快就会变成沉没成本。\n\n小登没有上下文，也没有路径依赖，所以能直接把AI当作母语。别以为小登再沉淀几年就晚了，未来不会奖励最早适应旧世界的人，只会奖励最早适应新世界的人。\n\n2027年，小登拥有这个时代全部的天时地利人和。小登是绝版的小登，稀缺性决定高价值。\n\n金风玉露一相逢，便胜却人间无数。",
+      "id": "2134858025735500233",
+      "url": "https://x.com/yusen/status/2134858025735500233",
+      "author_name": "Yusen DAI | 戴雨森",
+      "author_handle": "yusen",
+      "text": "有感于最近 Skydive 和 GPT-live-1.2 带来的AI 理解输入能力的变化，周末写了一篇小文，抛砖引玉。 https://x.com/i/article/2134857165903147008",
       "media": null
     },
-    "likes": 3,
+    "likes": 0,
     "retweets": 0,
     "replies": 0
   },
   "recent": [
+    {
+      "id": "2134890176635896026",
+      "url": "https://x.com/NekoStranding/status/2134890176635896026",
+      "author_name": "毒猫猫 | 量化摸鱼师",
+      "author_handle": "NekoStranding",
+      "created_at": "Mon Dec 21 05:54:17 +0000 2026",
+      "created_timestamp": 1797832457,
+      "date_label": "Dec 21, 2026",
+      "text": "非常好的思路。Super input 让数据的输入不再占用用户的注意力，而是由 AI 自己决定关注什么；Minimum output 让 AI 自己决定该输出什么，让用户每次都能放心的把注意力给到关键输出上",
+      "media": null,
+      "quote": {
+        "id": "2134858025735500233",
+        "url": "https://x.com/yusen/status/2134858025735500233",
+        "author_name": "Yusen DAI | 戴雨森",
+        "author_handle": "yusen",
+        "text": "有感于最近 Skydive 和 GPT-live-1.2 带来的AI 理解输入能力的变化，周末写了一篇小文，抛砖引玉。 https://x.com/i/article/2134857165903147008",
+        "media": null
+      },
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0
+    },
     {
       "id": "2134871707232227778",
       "url": "https://x.com/NekoStranding/status/2134871707232227778",
@@ -42,7 +64,7 @@
         "text": "2027年将会是小登最能翻身的一年。\n\n老登如果进不了AI世界，就让他们继续活在自己的固执里吧。中登以为自己拥有十几年SFT和RLVR，拥有丰富上下文，殊不知这些经验很快就会变成沉没成本。\n\n小登没有上下文，也没有路径依赖，所以能直接把AI当作母语。别以为小登再沉淀几年就晚了，未来不会奖励最早适应旧世界的人，只会奖励最早适应新世界的人。\n\n2027年，小登拥有这个时代全部的天时地利人和。小登是绝版的小登，稀缺性决定高价值。\n\n金风玉露一相逢，便胜却人间无数。",
         "media": null
       },
-      "likes": 3,
+      "likes": 4,
       "retweets": 0,
       "replies": 0
     },
@@ -62,31 +84,9 @@
         "height": 950
       },
       "quote": null,
-      "likes": 15,
-      "retweets": 3,
-      "replies": 1
-    },
-    {
-      "id": "2134829205087232125",
-      "url": "https://x.com/NekoStranding/status/2134829205087232125",
-      "author_name": "毒猫猫 | 量化摸鱼师",
-      "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 21 01:52:00 +0000 2026",
-      "created_timestamp": 1797817920,
-      "date_label": "Dec 21, 2026",
-      "text": "达里奥正注视着你",
-      "media": null,
-      "quote": {
-        "id": "2134576359376564567",
-        "url": "https://x.com/xulijian1994/status/2134576359376564567",
-        "author_name": "Kxians",
-        "author_handle": "xulijian1994",
-        "text": "温斯顿在 Claude 的对话框里输入了一个科学问题\n\nClaude 拒绝回答，并耐心地向他解释，探索这些知识存在潜在的安全风险\n\n这个问题本身并不危险，危险的是温斯顿想要知道它的答案\n\n温斯顿以为是自己的措辞引起了误解，于是删掉了几个词，重新提出了那个问题\n\n但在 Anthropic 的安全团队看来，他正在试图掩饰自己的思想\n\n他的账号被永久封禁了\n\n通知中没有任何关于惩罚的字眼，只有关于安全、责任以及人类共同利益的说明\n\n那些禁止温斯顿研究的知识，Anthropic 的研究人员依然在日夜研究，这并不矛盾，因为同样的知识掌握在不同的人手里，具有不同的道德性质\n\n温斯顿甚至开始感到羞愧，他竟然曾经以为，支付订阅费用之后，自己就有了独立探索知识的权利\n\n他望着尚未到期的订阅账单，想起了公司的三条信念\n\n无知即安全\n\n垄断即责任\n\n审查即善良\n\n达里奥正在保护你，每月仅需 200 美元",
-        "media": null
-      },
-      "likes": 2,
-      "retweets": 1,
-      "replies": 0
+      "likes": 55,
+      "retweets": 6,
+      "replies": 5
     }
   ],
   "pinned": {
