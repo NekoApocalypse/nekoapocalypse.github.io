@@ -1,92 +1,112 @@
 {
-  "updated_at": "2026-12-21T15:17:55Z",
+  "updated_at": "2026-12-22T06:43:29Z",
   "handle": "NekoStranding",
   "latest": {
-    "id": "2134890176635896026",
-    "url": "https://x.com/NekoStranding/status/2134890176635896026",
+    "id": "2135236904211951653",
+    "url": "https://x.com/NekoStranding/status/2135236904211951653",
     "author_name": "毒猫猫 | 量化摸鱼师",
     "author_handle": "NekoStranding",
-    "created_at": "Mon Dec 21 05:54:17 +0000 2026",
-    "created_timestamp": 1797832457,
-    "date_label": "Dec 21, 2026",
-    "text": "非常好的思路。Super input 让数据的输入不再占用用户的注意力，而是由 AI 自己决定关注什么；Minimum output 让 AI 自己决定该输出什么，让用户每次都能放心的把注意力给到关键输出上",
+    "created_at": "Tue Dec 22 04:52:03 +0000 2026",
+    "created_timestamp": 1797915123,
+    "date_label": "Dec 22, 2026",
+    "text": "OpenAI 这是准备另开新赛道了，不在编程和做题上往死里卷了。\n\n这是非常好的想法。拓展能力边界、解决行业问题。比那种模型牛逼了就跑出去搞安全勒索的神棍公司强太多",
     "media": null,
     "quote": {
-      "id": "2134858025735500233",
-      "url": "https://x.com/yusen/status/2134858025735500233",
-      "author_name": "Yusen DAI | 戴雨森",
-      "author_handle": "yusen",
-      "text": "有感于最近 Skydive 和 GPT-live-1.2 带来的AI 理解输入能力的变化，周末写了一篇小文，抛砖引玉。 https://x.com/i/article/2134857165903147008",
-      "media": null
+      "id": "2135014448427565210",
+      "url": "https://x.com/OpenAI/status/2135014448427565210",
+      "author_name": "OpenAI",
+      "author_handle": "OpenAI",
+      "text": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://openai.com/index/voyager",
+      "media": {
+        "type": "video",
+        "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?format=jpg&name=medium",
+        "video_url": "https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4?tag=29",
+        "width": 2720,
+        "height": 1530
+      }
     },
-    "likes": 0,
+    "likes": 2,
     "retweets": 0,
     "replies": 0
   },
   "recent": [
     {
-      "id": "2134890176635896026",
-      "url": "https://x.com/NekoStranding/status/2134890176635896026",
+      "id": "2135236904211951653",
+      "url": "https://x.com/NekoStranding/status/2135236904211951653",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 21 05:54:17 +0000 2026",
-      "created_timestamp": 1797832457,
-      "date_label": "Dec 21, 2026",
-      "text": "非常好的思路。Super input 让数据的输入不再占用用户的注意力，而是由 AI 自己决定关注什么；Minimum output 让 AI 自己决定该输出什么，让用户每次都能放心的把注意力给到关键输出上",
+      "created_at": "Tue Dec 22 04:52:03 +0000 2026",
+      "created_timestamp": 1797915123,
+      "date_label": "Dec 22, 2026",
+      "text": "OpenAI 这是准备另开新赛道了，不在编程和做题上往死里卷了。\n\n这是非常好的想法。拓展能力边界、解决行业问题。比那种模型牛逼了就跑出去搞安全勒索的神棍公司强太多",
       "media": null,
       "quote": {
-        "id": "2134858025735500233",
-        "url": "https://x.com/yusen/status/2134858025735500233",
-        "author_name": "Yusen DAI | 戴雨森",
-        "author_handle": "yusen",
-        "text": "有感于最近 Skydive 和 GPT-live-1.2 带来的AI 理解输入能力的变化，周末写了一篇小文，抛砖引玉。 https://x.com/i/article/2134857165903147008",
-        "media": null
+        "id": "2135014448427565210",
+        "url": "https://x.com/OpenAI/status/2135014448427565210",
+        "author_name": "OpenAI",
+        "author_handle": "OpenAI",
+        "text": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://openai.com/index/voyager",
+        "media": {
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4?tag=29",
+          "width": 2720,
+          "height": 1530
+        }
       },
-      "likes": 0,
+      "likes": 2,
       "retweets": 0,
       "replies": 0
     },
     {
-      "id": "2134871707232227778",
-      "url": "https://x.com/NekoStranding/status/2134871707232227778",
+      "id": "2135235332958499191",
+      "url": "https://x.com/NekoStranding/status/2135235332958499191",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 21 04:40:53 +0000 2026",
-      "created_timestamp": 1797828053,
-      "date_label": "Dec 21, 2026",
-      "text": "看小登理论，当小登！\n\n千万不要把自己之前的手感和积累过分当回事。新时代，新规则，我们都是小登",
+      "created_at": "Tue Dec 22 04:45:48 +0000 2026",
+      "created_timestamp": 1797914748,
+      "date_label": "Dec 22, 2026",
+      "text": "卧槽 卧槽 卧槽... GPT 6.3 Astra 的建模能力原来是这么用的？\n\n你特娘的还真是个天才.jpg",
       "media": null,
       "quote": {
-        "id": "2134869809040883744",
-        "url": "https://x.com/mizorewww/status/2134869809040883744",
-        "author_name": "雨夹雪❄️",
-        "author_handle": "mizorewww",
-        "text": "2027年将会是小登最能翻身的一年。\n\n老登如果进不了AI世界，就让他们继续活在自己的固执里吧。中登以为自己拥有十几年SFT和RLVR，拥有丰富上下文，殊不知这些经验很快就会变成沉没成本。\n\n小登没有上下文，也没有路径依赖，所以能直接把AI当作母语。别以为小登再沉淀几年就晚了，未来不会奖励最早适应旧世界的人，只会奖励最早适应新世界的人。\n\n2027年，小登拥有这个时代全部的天时地利人和。小登是绝版的小登，稀缺性决定高价值。\n\n金风玉露一相逢，便胜却人间无数。",
-        "media": null
+        "id": "2134878076756791750",
+        "url": "https://x.com/Rainandust/status/2134878076756791750",
+        "author_name": "寻辰沐雨",
+        "author_handle": "Rainandust",
+        "text": "嗯对，这简直是艺术品😋\n\n6.3 Astra配上这个开源简直是绝配：\nhttps://github.com/azakhary/humanoit",
+        "media": {
+          "type": "video",
+          "thumb_url": "https://pbs.twimg.com/amplify_video_thumb/2134877048862830592/img/FOeUdLKOvtRTvzMY.jpg?format=jpg&name=medium",
+          "video_url": "https://video.twimg.com/amplify_video/2134877048862830592/vid/avc1/1600x1600/P-XIk-nyOh7nDyx1.mp4?tag=29",
+          "width": 1600,
+          "height": 1600
+        }
       },
       "likes": 4,
       "retweets": 0,
       "replies": 0
     },
     {
-      "id": "2134868417794789811",
-      "url": "https://x.com/NekoStranding/status/2134868417794789811",
+      "id": "2135230529025016022",
+      "url": "https://x.com/NekoStranding/status/2135230529025016022",
       "author_name": "毒猫猫 | 量化摸鱼师",
       "author_handle": "NekoStranding",
-      "created_at": "Mon Dec 21 04:27:49 +0000 2026",
-      "created_timestamp": 1797827269,
-      "date_label": "Dec 21, 2026",
-      "text": "介绍一下我们在 ICLR 27 的工作：\n\n物理世界中存在大量反常识的突变和极值结构，并且决定了复杂系统的关键走向。例如海面畸波、内波孤立子与反常扩散，大气湍流等\n\n我们将复分析中的柯西逼近方法，引入了物理 AI 建模，以更小的参数量，实现更快的收敛和更高的精度\n\n我认为物理 AI 正在补齐神经网络的一个重要能力短板。这也对我们进行金融建模有非常重要的意义",
-      "media": {
-        "type": "photo",
-        "thumb_url": "https://pbs.twimg.com/media/HaCTgVXagAAHRX9.jpg?name=medium",
-        "width": 1920,
-        "height": 950
+      "created_at": "Tue Dec 22 04:26:43 +0000 2026",
+      "created_timestamp": 1797913603,
+      "date_label": "Dec 22, 2026",
+      "text": "怕怕的，什么时候技术奇点也光顾我一下（",
+      "media": null,
+      "quote": {
+        "id": "2135181466904785377",
+        "url": "https://x.com/iamai_omni/status/2135181466904785377",
+        "author_name": "✧ 𝕀𝔸𝕄𝔸𝕀 ✧",
+        "author_handle": "iamai_omni",
+        "text": "这就是技术奇点的样子。欢迎进入事件视界（Event Horizon）👏\n\n22:00　GPT-Ada 发布\n03:30　Opus 5.6 发布\n04:00　售价 2.5 万美元的电动卡车投入生产\n04:36　GPT-6.2 Cyber 发布\n05:14　星舰发射\n05:21　助推器成功回收\n05:35　美国众议院以 331 票对 0 票通过 AI 芯片出口限制法案\n05:41　星舰进入轨道  \n\n这一切，都发生在不到 8 个小时里。",
+        "media": null
       },
-      "quote": null,
-      "likes": 55,
-      "retweets": 6,
-      "replies": 5
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0
     }
   ],
   "pinned": {
